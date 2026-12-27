@@ -46,8 +46,8 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build full
 
 | Project | Latest change | When |
 | :-- | :-- | :-- |
+| [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [feat: redesign portfolio as an interactive silk experience](https://github.com/alshadnjr/alshadh-portfolio/commit/1641a4fb572ebe23004ae95ec0adf35481a19ff2) | 27 Dec |
 | [safar-mvp](https://github.com/alshadnjr/safar-mvp) | [Rain rehearsal lands on an outdoor stop](https://github.com/alshadnjr/safar-mvp/commit/ed6305688fd3541904053949c68a6d2e4fa4e185) | 27 Dec |
-| [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [chore: update card generator, Projects.jsx, telemetry, and README for…](https://github.com/alshadnjr/alshadh-portfolio/commit/09b27550341f5e8fc76db47d63d689a177637185) | 26 Dec |
 | [detent-relay](https://github.com/alshadnjr/detent-relay) | [fix: sync SettingsModal formData on open/config load and re-record re…](https://github.com/alshadnjr/detent-relay/commit/a006d0bfc24d87d48fc5e3fbf026a10942c051cd) | 26 Dec |
 | [bipartite-resonance](https://github.com/alshadnjr/bipartite-resonance) | [fix: dedent HTML blocks so Home/Discover render cleanly and re-record…](https://github.com/alshadnjr/bipartite-resonance/commit/72d0f519295fafa6e6088e53fa1c2dd90b469ae6) | 26 Dec |
 | [expense-categorizer](https://github.com/alshadnjr/expense-categorizer) | [chore: harden API validation, fix client audit, add CI, demo, and README](https://github.com/alshadnjr/expense-categorizer/commit/faa8e82bbf2498961e087aaf0046cec73ab5b3f9) | 26 Dec |

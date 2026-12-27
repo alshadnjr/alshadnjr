@@ -188,11 +188,11 @@
   },
   {
    "date": "2026-12-14",
-   "count": 0
+   "count": 3
   },
   {
    "date": "2026-12-15",
-   "count": 41
+   "count": 38
   },
   {
    "date": "2026-12-16",
@@ -240,11 +240,11 @@
   },
   {
    "date": "2026-12-27",
-   "count": 44
+   "count": 46
   }
  ],
  "languages": {
-  "JavaScript": 958030,
+  "JavaScript": 986056,
   "TypeScript": 1263270,
   "CSS": 204066,
   "HTML": 153258,
@@ -259,22 +259,22 @@
    "name": "alshadh-portfolio",
    "url": "https://github.com/alshadnjr/alshadh-portfolio",
    "ci": null,
-   "updated": "2026-12-26T05:40:54Z",
+   "updated": "2026-12-27T07:24:34Z",
    "latest": {
-    "message": "chore: update card generator, Projects.jsx, telemetry, and README for…",
-    "date": "2026-12-26T05:38:38Z",
-    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/09b27550341f5e8fc76db47d63d689a177637185"
+    "message": "feat: redesign portfolio as an interactive silk experience",
+    "date": "2026-12-27T07:24:34Z",
+    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/1641a4fb572ebe23004ae95ec0adf35481a19ff2"
    }
   },
   {
    "name": "alshadnjr",
    "url": "https://github.com/alshadnjr/alshadnjr",
    "ci": null,
-   "updated": "2026-12-26T05:40:59Z",
+   "updated": "2026-12-27T07:24:09Z",
    "latest": {
-    "message": "chore: replace Feedback_engine_frontend card with Feedback_engine, re…",
-    "date": "2026-12-26T05:38:31Z",
-    "url": "https://github.com/alshadnjr/alshadnjr/commit/2d81f8d491f1aca0c35c42216447b120b9e847da"
+    "message": "feat: redesign profile README with silk artwork and live activity",
+    "date": "2026-12-27T07:24:09Z",
+    "url": "https://github.com/alshadnjr/alshadnjr/commit/55f9ab4a6d752577c9a4e80cb6ad38ead0dd414d"
    }
   },
   {
