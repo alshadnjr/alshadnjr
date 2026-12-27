@@ -1,95 +1,59 @@
-<div align="center">
-  <a href="https://alshadh-portfolio.vercel.app">
-    <img src="./assets/hero.svg" alt="Alshadh - CSE (IoT) at Jain University, Full-Stack, AI/ML and IoT Portfolio Hero" width="100%" />
-  </a>
+<a href="https://alshadh-portfolio.vercel.app"><picture><source media="(max-width: 600px)" srcset="./assets/hero-slim.svg"><img src="./assets/hero.svg" width="100%" alt="Alshadh. Full-stack, machine learning and IoT. Jain University, Bengaluru. Open to internships."></picture></a>
 
-  <br /><br />
+I'm a computer science (IoT) student at Jain University, Bengaluru. I build full-stack apps, machine learning tools and developer utilities, and I like shipping things people can open and try.
 
-  <a href="https://alshadh-portfolio.vercel.app/assets/Alshadh-Resume.pdf">
-    <img src="./assets/btn-resume.svg" alt="View resume PDF" width="164" height="52" />
-  </a>
-  &nbsp;
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=alshadnjr@gmail.com">
-    <img src="./assets/btn-email.svg" alt="Email me in Gmail (alshadnjr@gmail.com)" width="156" height="52" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/alshadnjr?tab=repositories">
-    <img src="./assets/btn-repos.svg" alt="View all GitHub repositories" width="156" height="52" />
-  </a>
-  &nbsp;
-  <a href="https://alshadh-portfolio.vercel.app">
-    <img src="./assets/btn-live.svg" alt="Open live Obsidian Telemetry portfolio website" width="164" height="52" />
-  </a>
+<p align="center"><a href="https://alshadh-portfolio.vercel.app"><img src="./assets/btn-portfolio.svg" width="32%" alt="Portfolio website"></a>&nbsp;<a href="https://alshadh-portfolio.vercel.app/assets/Alshadh-Resume.pdf"><img src="./assets/btn-resume.svg" width="32%" alt="Résumé (PDF)"></a>&nbsp;<a href="mailto:alshadnjr@gmail.com"><img src="./assets/btn-email.svg" width="32%" alt="Email me"></a></p>
 
-  <br /><br />
+## Selected projects
 
-  <a href="https://alshadh-portfolio.vercel.app/#about">
-    <img src="./assets/panel-about.svg" alt="About Alshadh: CSE (IoT) student, Web, AI/ML, IoT focus, and spoken languages" width="100%" />
-  </a>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/replaylab-ai"><img src="./assets/tile-replaylab.svg" width="100%" alt="Replaylab AI"></a><br>Turns a failed AI agent run into a CI test. Records each step, lets you fork from any of them, and replays the fix.<br><sub>TypeScript, SQLite. <!-- live:repo:replaylab-ai -->CI passing, updated 16 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/pii-shield"><img src="./assets/tile-pii-shield.svg" width="100%" alt="PII Shield"></a><br>A local proxy that masks emails, phone numbers, PAN and Aadhaar before a prompt reaches an AI model, then restores them.<br><sub>JavaScript, Node.js. <!-- live:repo:pii-shield -->CI passing, updated 16 Dec<!-- /live --></sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/safar-mvp"><img src="./assets/tile-safar.svg" width="100%" alt="SAFAR"></a><br>A trip planner for India that rearranges your day when it rains. Team project for Smart India Hackathon 2026. <a href="https://safar-mvp-ivory.vercel.app">Try it live</a>.<br><sub>TypeScript, Gemini. <!-- live:repo:safar-mvp -->CI passing, updated 27 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/tidelint"><img src="./assets/tile-tidelint.svg" width="100%" alt="Tidelint"></a><br>A self-hosted toolbox for cleaning, deduplicating, converting and masking CSV, Excel and JSON files.<br><sub>TypeScript, Python, FastAPI. <!-- live:repo:tidelint -->CI passing, updated 22 Dec<!-- /live --></sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/detent-relay"><img src="./assets/tile-detent.svg" width="100%" alt="Detent Relay"></a><br>A desktop gear shifter for switching Gemini CLI models, with spring physics and synthesised gearbox sounds.<br><sub>Electron, React, tmux. <!-- live:repo:detent-relay -->CI passing, updated 26 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/bipartite-resonance"><img src="./assets/tile-melodymap.svg" width="100%" alt="MelodyMap"></a><br>Recommends music by comparing listeners across a graph of who played and liked what.<br><sub>Python, NetworkX, Streamlit. <!-- live:repo:bipartite-resonance -->CI passing, updated 26 Dec<!-- /live --></sub></td>
+</tr>
+</table>
 
-  <br /><br />
+<details>
+<summary><b>More projects</b></summary>
+<br>
 
-  <a href="https://alshadh-portfolio.vercel.app/#projects">
-    <img src="./assets/panel-projects-header.svg" alt="All Public Repositories section header linking to live portfolio Projects" width="100%" />
-  </a>
+- [Feedback Engine](https://github.com/alshadnjr/Feedback_engine): sorts multilingual store feedback and flags safety risks. Team project for ZENITH'26, with a [live demo](https://feedbackengine.perfectionists.me).
+- [Emergency Network](https://github.com/alshadnjr/minimum-cost-emergency-network): compares Prim and Kruskal on 1,255 Bengaluru emergency facilities.
+- [SkinGuard AI](https://github.com/alshadnjr/skinguard-ai): a wound-monitoring and skin-lesion screening prototype for research, not diagnosis.
+- [CareerOS AI](https://github.com/alshadnjr/careeros-ai): a platform for finding internships.
+- [BookFlow](https://github.com/alshadnjr/bookflow): appointment booking for small businesses, with Stripe checkout.
+- [Expense Categorizer](https://github.com/alshadnjr/expense-categorizer): sorts bank transactions into spending categories with scikit-learn.
 
-  <br />
+</details>
 
-  <a href="https://github.com/alshadnjr/careeros-ai">
-    <img src="./assets/repo-careeros-ai.svg" alt="careeros-ai: CareerOS AI - Internship hunting platform" width="100%" />
-  </a>
+## What I work with
 
-  <br />
+<picture><source media="(max-width: 600px)" srcset="./assets/skills-slim.svg"><img src="./assets/skills.svg" width="100%" alt="Web: React, Next.js, TypeScript, Node.js, Express, MongoDB, Prisma, Electron. AI and ML: PyTorch, scikit-learn, LightGBM, YOLOv8, OpenCV, FastAPI, NetworkX. IoT and systems: Socket.IO, sensor telemetry, Docker, GitHub Actions, Shell, Vercel."></picture>
 
-  <a href="https://github.com/alshadnjr/skinguard-ai"><img src="./assets/repo-skinguard-ai.svg" alt="skinguard-ai: Full-stack wound-healing monitor and skin-lesion screening prototype (React, Express, FastAPI, PyTorch)." width="402" /></a>
-  &nbsp;
-  <a href="https://github.com/alshadnjr/bipartite-resonance"><img src="./assets/repo-bipartite-resonance.svg" alt="bipartite-resonance · MelodyMap: Graph-based music recommendation system built with Python, NetworkX, Pandas, Matplotlib, and Streamlit using weighted Jaccard similarity." width="402" /></a>
+## Live from GitHub
 
-  <br />
+<picture><source media="(max-width: 600px)" srcset="./assets/live-slim.svg"><img src="./assets/live.svg" width="100%" alt="Contributions per day for the last 60 days, merged pull requests, projects passing CI, and code by language."></picture>
 
-  <a href="https://github.com/alshadnjr/minimum-cost-emergency-network"><img src="./assets/repo-minimum-cost-emergency-network.svg" alt="minimum-cost-emergency-network · MST: Prim vs Kruskal Minimum Spanning Tree (MST) network modeling 1,255 Bengaluru emergency facilities with a Streamlit dashboard and Flask API." width="402" /></a>
-  &nbsp;
-  <a href="https://github.com/alshadnjr/detent-relay"><img src="./assets/repo-detent-relay.svg" alt="detent-relay: Tactile manual gear shifter companion app for Gemini CLI with real-time tmux synchronization (Electron, React, Framer Motion, Web Audio API)." width="402" /></a>
+<!-- live:latest -->
 
-  <br />
+| Project | Latest change | When |
+| :-- | :-- | :-- |
+| [safar-mvp](https://github.com/alshadnjr/safar-mvp) | [Rain rehearsal lands on an outdoor stop](https://github.com/alshadnjr/safar-mvp/commit/ed6305688fd3541904053949c68a6d2e4fa4e185) | 27 Dec |
+| [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [chore: update card generator, Projects.jsx, telemetry, and README for…](https://github.com/alshadnjr/alshadh-portfolio/commit/09b27550341f5e8fc76db47d63d689a177637185) | 26 Dec |
+| [detent-relay](https://github.com/alshadnjr/detent-relay) | [fix: sync SettingsModal formData on open/config load and re-record re…](https://github.com/alshadnjr/detent-relay/commit/a006d0bfc24d87d48fc5e3fbf026a10942c051cd) | 26 Dec |
+| [bipartite-resonance](https://github.com/alshadnjr/bipartite-resonance) | [fix: dedent HTML blocks so Home/Discover render cleanly and re-record…](https://github.com/alshadnjr/bipartite-resonance/commit/72d0f519295fafa6e6088e53fa1c2dd90b469ae6) | 26 Dec |
+| [expense-categorizer](https://github.com/alshadnjr/expense-categorizer) | [chore: harden API validation, fix client audit, add CI, demo, and README](https://github.com/alshadnjr/expense-categorizer/commit/faa8e82bbf2498961e087aaf0046cec73ab5b3f9) | 26 Dec |
 
-  <a href="https://github.com/alshadnjr/bookflow"><img src="./assets/repo-bookflow.svg" alt="bookflow: Full-stack appointment booking web application for small businesses, built with React, Vite, Express, and MongoDB." width="402" /></a>
-  &nbsp;
-  <a href="https://github.com/alshadnjr/expense-categorizer"><img src="./assets/repo-expense-categorizer.svg" alt="expense-categorizer: Full-stack web application that classifies bank transaction descriptions into spending categories using a TF-IDF + Logistic Regression model served by FastAPI, with a React (Vite) and Chart.js frontend." width="402" /></a>
+<!-- /live -->
 
-  <br />
+## Say hello
 
-  <a href="https://github.com/alshadnjr/Feedback_engine"><img src="./assets/repo-Feedback_engine.svg" alt="Feedback_engine · Team project (fork): Team project (my fork, Team ZE26R13): multilingual Voice-of-Store feedback classification, safety triage, regional briefs, and emerging-issue detection for ZENITH&#39;26 RT-05." width="402" /></a>
-  &nbsp;
-  <a href="https://github.com/alshadnjr/alshadnjr"><img src="./assets/repo-alshadnjr.svg" alt="alshadnjr: GitHub profile README" width="402" /></a>
-
-  <br />
-
-  <a href="https://github.com/alshadnjr/pii-shield"><img src="./assets/repo-pii-shield.svg" alt="pii-shield: Privacy proxy that detects and masks personal data before prompts reach AI models" width="402" /></a>
-  &nbsp;
-  <a href="https://github.com/alshadnjr/replaylab-ai"><img src="./assets/repo-replaylab-ai.svg" alt="replaylab-ai: Turn a failed agent run into a CI test. Local-first time-travel debugger, OpenAI-compatible proxy, and regression suite for AI agents." width="402" /></a>
-
-  <br />
-
-  <a href="https://github.com/alshadnjr/safar-mvp"><img src="./assets/repo-safar-mvp.svg" alt="safar-mvp: SAFAR: AI tourism trip-planner (Smart India Hackathon 2026 MVP)" width="402" /></a>
-  &nbsp;
-  <a href="https://github.com/alshadnjr/tidelint"><img src="./assets/repo-tidelint.svg" alt="tidelint: Self-hosted data toolbox for cleaning, deduplicating, validating, converting, and masking CSV, Excel, and JSON files." width="402" /></a>
-
-  <br /><br />
-
-  <a href="https://alshadh-portfolio.vercel.app/#projects">
-    <img src="./assets/panel-projects-footer.svg" alt="Off-GitHub builds (TableWatch AI, Avishkar Team Project) and private repository totals" width="100%" />
-  </a>
-
-  <br /><br />
-
-  <a href="https://alshadh-portfolio.vercel.app/#skills">
-    <img src="./assets/panel-skills.svg" alt="Skills and measured languages grouped across Web, AI/ML, and IoT" width="100%" />
-  </a>
-
-  <br /><br />
-
-  <a href="https://alshadh-portfolio.vercel.app/#telemetry">
-    <img src="./assets/panel-telemetry.svg" alt="Verified GitHub telemetry: 52-week contribution heatmap, authored commits per repo, and language split" width="100%" />
-  </a>
-</div>
+I'm open to internships and to building things with other people. Write to me at [alshadnjr@gmail.com](mailto:alshadnjr@gmail.com). I speak English, Malayalam, Tamil and Hindi.

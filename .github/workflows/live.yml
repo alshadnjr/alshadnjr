@@ -1,0 +1,33 @@
+name: Refresh live profile
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-profile
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch public GitHub activity
+        run: node scripts/fetch-live.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Draw the live panel and update the README
+        run: node scripts/render-live.mjs
+      - name: Commit if anything changed
+        run: |
+          git add README.md data/live.json assets/live.svg assets/live-slim.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh live profile data'
+          git push

@@ -1,0 +1,402 @@
+{
+ "contributions": 318,
+ "mergedPullRequests": 29,
+ "days": [
+  {
+   "date": "2026-10-29",
+   "count": 0
+  },
+  {
+   "date": "2026-10-30",
+   "count": 0
+  },
+  {
+   "date": "2026-10-31",
+   "count": 0
+  },
+  {
+   "date": "2026-11-01",
+   "count": 0
+  },
+  {
+   "date": "2026-11-02",
+   "count": 0
+  },
+  {
+   "date": "2026-11-03",
+   "count": 0
+  },
+  {
+   "date": "2026-11-04",
+   "count": 0
+  },
+  {
+   "date": "2026-11-05",
+   "count": 0
+  },
+  {
+   "date": "2026-11-06",
+   "count": 0
+  },
+  {
+   "date": "2026-11-07",
+   "count": 0
+  },
+  {
+   "date": "2026-11-08",
+   "count": 0
+  },
+  {
+   "date": "2026-11-09",
+   "count": 0
+  },
+  {
+   "date": "2026-11-10",
+   "count": 0
+  },
+  {
+   "date": "2026-11-11",
+   "count": 0
+  },
+  {
+   "date": "2026-11-12",
+   "count": 0
+  },
+  {
+   "date": "2026-11-13",
+   "count": 0
+  },
+  {
+   "date": "2026-11-14",
+   "count": 0
+  },
+  {
+   "date": "2026-11-15",
+   "count": 0
+  },
+  {
+   "date": "2026-11-16",
+   "count": 0
+  },
+  {
+   "date": "2026-11-17",
+   "count": 0
+  },
+  {
+   "date": "2026-11-18",
+   "count": 0
+  },
+  {
+   "date": "2026-11-19",
+   "count": 0
+  },
+  {
+   "date": "2026-11-20",
+   "count": 0
+  },
+  {
+   "date": "2026-11-21",
+   "count": 0
+  },
+  {
+   "date": "2026-11-22",
+   "count": 0
+  },
+  {
+   "date": "2026-11-23",
+   "count": 0
+  },
+  {
+   "date": "2026-11-24",
+   "count": 0
+  },
+  {
+   "date": "2026-11-25",
+   "count": 0
+  },
+  {
+   "date": "2026-11-26",
+   "count": 0
+  },
+  {
+   "date": "2026-11-27",
+   "count": 0
+  },
+  {
+   "date": "2026-11-28",
+   "count": 0
+  },
+  {
+   "date": "2026-11-29",
+   "count": 6
+  },
+  {
+   "date": "2026-11-30",
+   "count": 2
+  },
+  {
+   "date": "2026-12-01",
+   "count": 0
+  },
+  {
+   "date": "2026-12-02",
+   "count": 0
+  },
+  {
+   "date": "2026-12-03",
+   "count": 0
+  },
+  {
+   "date": "2026-12-04",
+   "count": 0
+  },
+  {
+   "date": "2026-12-05",
+   "count": 0
+  },
+  {
+   "date": "2026-12-06",
+   "count": 18
+  },
+  {
+   "date": "2026-12-07",
+   "count": 0
+  },
+  {
+   "date": "2026-12-08",
+   "count": 0
+  },
+  {
+   "date": "2026-12-09",
+   "count": 1
+  },
+  {
+   "date": "2026-12-10",
+   "count": 0
+  },
+  {
+   "date": "2026-12-11",
+   "count": 0
+  },
+  {
+   "date": "2026-12-12",
+   "count": 0
+  },
+  {
+   "date": "2026-12-13",
+   "count": 0
+  },
+  {
+   "date": "2026-12-14",
+   "count": 0
+  },
+  {
+   "date": "2026-12-15",
+   "count": 41
+  },
+  {
+   "date": "2026-12-16",
+   "count": 40
+  },
+  {
+   "date": "2026-12-17",
+   "count": 0
+  },
+  {
+   "date": "2026-12-18",
+   "count": 44
+  },
+  {
+   "date": "2026-12-19",
+   "count": 32
+  },
+  {
+   "date": "2026-12-20",
+   "count": 0
+  },
+  {
+   "date": "2026-12-21",
+   "count": 0
+  },
+  {
+   "date": "2026-12-22",
+   "count": 26
+  },
+  {
+   "date": "2026-12-23",
+   "count": 0
+  },
+  {
+   "date": "2026-12-24",
+   "count": 1
+  },
+  {
+   "date": "2026-12-25",
+   "count": 0
+  },
+  {
+   "date": "2026-12-26",
+   "count": 47
+  },
+  {
+   "date": "2026-12-27",
+   "count": 44
+  }
+ ],
+ "languages": {
+  "JavaScript": 958030,
+  "TypeScript": 1263270,
+  "CSS": 204066,
+  "HTML": 153258,
+  "Dockerfile": 3352,
+  "Python": 877845,
+  "Shell": 5890,
+  "Jupyter Notebook": 4349,
+  "Batchfile": 2169
+ },
+ "repos": [
+  {
+   "name": "alshadh-portfolio",
+   "url": "https://github.com/alshadnjr/alshadh-portfolio",
+   "ci": null,
+   "updated": "2026-12-26T05:40:54Z",
+   "latest": {
+    "message": "chore: update card generator, Projects.jsx, telemetry, and README for…",
+    "date": "2026-12-26T05:38:38Z",
+    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/09b27550341f5e8fc76db47d63d689a177637185"
+   }
+  },
+  {
+   "name": "alshadnjr",
+   "url": "https://github.com/alshadnjr/alshadnjr",
+   "ci": null,
+   "updated": "2026-12-26T05:40:59Z",
+   "latest": {
+    "message": "chore: replace Feedback_engine_frontend card with Feedback_engine, re…",
+    "date": "2026-12-26T05:38:31Z",
+    "url": "https://github.com/alshadnjr/alshadnjr/commit/2d81f8d491f1aca0c35c42216447b120b9e847da"
+   }
+  },
+  {
+   "name": "bipartite-resonance",
+   "url": "https://github.com/alshadnjr/bipartite-resonance",
+   "ci": "passing",
+   "updated": "2026-12-26T04:39:01Z",
+   "latest": {
+    "message": "fix: dedent HTML blocks so Home/Discover render cleanly and re-record…",
+    "date": "2026-12-26T04:33:29Z",
+    "url": "https://github.com/alshadnjr/bipartite-resonance/commit/72d0f519295fafa6e6088e53fa1c2dd90b469ae6"
+   }
+  },
+  {
+   "name": "bookflow",
+   "url": "https://github.com/alshadnjr/bookflow",
+   "ci": "passing",
+   "updated": "2026-12-25T21:30:19Z",
+   "latest": {
+    "message": "docs: add animated demo GIF under README Demo section",
+    "date": "2026-12-25T21:28:30Z",
+    "url": "https://github.com/alshadnjr/bookflow/commit/1ed13a68353758f7b321746d5d53068c3629dbbd"
+   }
+  },
+  {
+   "name": "careeros-ai",
+   "url": "https://github.com/alshadnjr/careeros-ai",
+   "ci": null,
+   "updated": "2026-12-06T09:59:54Z",
+   "latest": {
+    "message": "docs: redesign README with company logos",
+    "date": "2026-12-06T09:59:54Z",
+    "url": "https://github.com/alshadnjr/careeros-ai/commit/839ba97c1b7176953119051f982f2c3fe5733640"
+   }
+  },
+  {
+   "name": "detent-relay",
+   "url": "https://github.com/alshadnjr/detent-relay",
+   "ci": "passing",
+   "updated": "2026-12-26T04:39:05Z",
+   "latest": {
+    "message": "fix: sync SettingsModal formData on open/config load and re-record re…",
+    "date": "2026-12-26T04:33:33Z",
+    "url": "https://github.com/alshadnjr/detent-relay/commit/a006d0bfc24d87d48fc5e3fbf026a10942c051cd"
+   }
+  },
+  {
+   "name": "expense-categorizer",
+   "url": "https://github.com/alshadnjr/expense-categorizer",
+   "ci": "passing",
+   "updated": "2026-12-26T04:07:04Z",
+   "latest": {
+    "message": "chore: harden API validation, fix client audit, add CI, demo, and README",
+    "date": "2026-12-25T21:36:44Z",
+    "url": "https://github.com/alshadnjr/expense-categorizer/commit/faa8e82bbf2498961e087aaf0046cec73ab5b3f9"
+   }
+  },
+  {
+   "name": "minimum-cost-emergency-network",
+   "url": "https://github.com/alshadnjr/minimum-cost-emergency-network",
+   "ci": "passing",
+   "updated": "2026-12-25T21:28:32Z",
+   "latest": {
+    "message": "docs: embed 60s demo GIF in README with MP4 link",
+    "date": "2026-12-25T21:26:57Z",
+    "url": "https://github.com/alshadnjr/minimum-cost-emergency-network/commit/61a252d71a7d6e68a25d78b4a1c111cd36144882"
+   }
+  },
+  {
+   "name": "pii-shield",
+   "url": "https://github.com/alshadnjr/pii-shield",
+   "ci": "passing",
+   "updated": "2026-12-16T17:06:49Z",
+   "latest": {
+    "message": "docs: restructure README with badges, TOC, security table, and detail…",
+    "date": "2026-12-16T17:05:24Z",
+    "url": "https://github.com/alshadnjr/pii-shield/commit/74e525199201c29d89b78109d86bd5583c8e7cf4"
+   }
+  },
+  {
+   "name": "replaylab-ai",
+   "url": "https://github.com/alshadnjr/replaylab-ai",
+   "ci": "passing",
+   "updated": "2026-12-15T20:41:41Z",
+   "latest": {
+    "message": "Update README.md",
+    "date": "2026-12-15T20:41:41Z",
+    "url": "https://github.com/alshadnjr/replaylab-ai/commit/baadc16f80ff6a27e596eb61b40cdfbf606fc170"
+   }
+  },
+  {
+   "name": "safar-mvp",
+   "url": "https://github.com/alshadnjr/safar-mvp",
+   "ci": "passing",
+   "updated": "2026-12-27T05:53:26Z",
+   "latest": {
+    "message": "Rain rehearsal lands on an outdoor stop",
+    "date": "2026-12-27T05:48:34Z",
+    "url": "https://github.com/alshadnjr/safar-mvp/commit/ed6305688fd3541904053949c68a6d2e4fa4e185"
+   }
+  },
+  {
+   "name": "skinguard-ai",
+   "url": "https://github.com/alshadnjr/skinguard-ai",
+   "ci": null,
+   "updated": "2026-12-08T19:05:31Z",
+   "latest": {
+    "message": "fix: resolve auth session 401 console errors, upload error handling, …",
+    "date": "2026-12-08T19:05:31Z",
+    "url": "https://github.com/alshadnjr/skinguard-ai/commit/1b209cc788955678ed58ccbab237b27705b72501"
+   }
+  },
+  {
+   "name": "tidelint",
+   "url": "https://github.com/alshadnjr/tidelint",
+   "ci": "passing",
+   "updated": "2026-12-22T06:21:30Z",
+   "latest": {
+    "message": "docs: rewrite README in 12-section format with recorded demo.mp4 and …",
+    "date": "2026-12-22T06:11:43Z",
+    "url": "https://github.com/alshadnjr/tidelint/commit/d5d082b7c2c94305bfc6620fa71469f2540b8ecf"
+   }
+  }
+ ]
+}
