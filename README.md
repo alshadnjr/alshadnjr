@@ -16,7 +16,7 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build full
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/tidelint"><img src="./assets/tile-tidelint.svg" width="100%" alt="Tidelint"></a><br>A self-hosted toolbox for cleaning, deduplicating, converting and masking CSV, Excel and JSON files.<br><sub>TypeScript, Python, FastAPI. <!-- live:repo:tidelint -->CI passing, updated 22 Dec<!-- /live --></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/alshadnjr/detent-relay"><img src="./assets/tile-detent.svg" width="100%" alt="Detent Relay"></a><br>A desktop gear shifter for switching Gemini CLI models, with spring physics and synthesised gearbox sounds.<br><sub>Electron, React, tmux. <!-- live:repo:detent-relay -->CI passing, updated 26 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/detent-relay"><img src="./assets/tile-detent.svg" width="100%" alt="Detent Relay"></a><br>A desktop gear shifter for switching Gemini CLI models, with spring physics and synthesised gearbox sounds.<br><sub>Electron, React, tmux. <!-- live:repo:detent-relay -->CI passing, updated 27 Dec<!-- /live --></sub></td>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/bipartite-resonance"><img src="./assets/tile-melodymap.svg" width="100%" alt="MelodyMap"></a><br>Recommends music by comparing listeners across a graph of who played and liked what.<br><sub>Python, NetworkX, Streamlit. <!-- live:repo:bipartite-resonance -->CI passing, updated 27 Dec<!-- /live --></sub></td>
 </tr>
 </table>
@@ -46,11 +46,11 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build full
 
 | Project | Latest change | When |
 | :-- | :-- | :-- |
+| [detent-relay](https://github.com/alshadnjr/detent-relay) | [docs: say exactly what is tested on macOS](https://github.com/alshadnjr/detent-relay/commit/abfb54cab4f6e283dc9e3d2849b3049200112f03) | 27 Dec |
 | [minimum-cost-emergency-network](https://github.com/alshadnjr/minimum-cost-emergency-network) | [docs: describe the shared engine and widen the lint check](https://github.com/alshadnjr/minimum-cost-emergency-network/commit/0cda65fa52ca4f9789ecde2426db51ce8c40ab9a) | 27 Dec |
 | [bipartite-resonance](https://github.com/alshadnjr/bipartite-resonance) | [docs: report results on real data and re-record the demo](https://github.com/alshadnjr/bipartite-resonance/commit/bcb8e5d699d636da5a63b8f70a8ee585899f02b4) | 27 Dec |
 | [expense-categorizer](https://github.com/alshadnjr/expense-categorizer) | [feat: learn from corrections, flag uncertain results, and evaluate ho…](https://github.com/alshadnjr/expense-categorizer/commit/9cd38ee61810915388300d7b99da508931691c3f) | 27 Dec |
 | [bookflow](https://github.com/alshadnjr/bookflow) | [feat: let customers reschedule or cancel from a private link](https://github.com/alshadnjr/bookflow/commit/1ba04d4fc06722b02a7510b438a78a497900de01) | 27 Dec |
-| [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [docs: describe the silk redesign in the README](https://github.com/alshadnjr/alshadh-portfolio/commit/757112abafe516dac08121f0beb6c8e20bb45127) | 27 Dec |
 
 <!-- /live -->
 

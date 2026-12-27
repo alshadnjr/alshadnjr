@@ -1,6 +1,6 @@
 {
- "contributions": 341,
- "mergedPullRequests": 33,
+ "contributions": 348,
+ "mergedPullRequests": 34,
  "days": [
   {
    "date": "2026-10-29",
@@ -240,21 +240,28 @@
   },
   {
    "date": "2026-12-27",
-   "count": 69
+   "count": 76
   }
  ],
  "languages": {
-  "JavaScript": 1037868,
-  "TypeScript": 1263270,
-  "CSS": 204461,
-  "HTML": 153342,
+  "JavaScript": 1153832,
+  "TypeScript": 1526776,
+  "CSS": 246216,
+  "HTML": 156516,
   "Dockerfile": 3368,
-  "Python": 913443,
-  "Shell": 5890,
+  "Python": 989357,
+  "Shell": 6275,
   "Jupyter Notebook": 4349,
   "Batchfile": 2169
  },
  "repos": [
+  {
+   "name": "agent-undo",
+   "url": "https://github.com/alshadnjr/agent-undo",
+   "ci": "failing",
+   "updated": null,
+   "latest": null
+  },
   {
    "name": "alshadh-portfolio",
    "url": "https://github.com/alshadnjr/alshadh-portfolio",
@@ -314,11 +321,11 @@
    "name": "detent-relay",
    "url": "https://github.com/alshadnjr/detent-relay",
    "ci": "passing",
-   "updated": "2026-12-26T04:39:05Z",
+   "updated": "2026-12-27T16:17:54Z",
    "latest": {
-    "message": "fix: sync SettingsModal formData on open/config load and re-record re…",
-    "date": "2026-12-26T04:33:33Z",
-    "url": "https://github.com/alshadnjr/detent-relay/commit/a006d0bfc24d87d48fc5e3fbf026a10942c051cd"
+    "message": "docs: say exactly what is tested on macOS",
+    "date": "2026-12-27T12:28:24Z",
+    "url": "https://github.com/alshadnjr/detent-relay/commit/abfb54cab4f6e283dc9e3d2849b3049200112f03"
    }
   },
   {
@@ -331,6 +338,13 @@
     "date": "2026-12-27T10:57:30Z",
     "url": "https://github.com/alshadnjr/expense-categorizer/commit/9cd38ee61810915388300d7b99da508931691c3f"
    }
+  },
+  {
+   "name": "llm-bug-hunt",
+   "url": "https://github.com/alshadnjr/llm-bug-hunt",
+   "ci": "passing",
+   "updated": null,
+   "latest": null
   },
   {
    "name": "minimum-cost-emergency-network",
