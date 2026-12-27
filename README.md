@@ -17,7 +17,7 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build full
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/detent-relay"><img src="./assets/tile-detent.svg" width="100%" alt="Detent Relay"></a><br>A desktop gear shifter for switching Gemini CLI models, with spring physics and synthesised gearbox sounds.<br><sub>Electron, React, tmux. <!-- live:repo:detent-relay -->CI passing, updated 26 Dec<!-- /live --></sub></td>
-<td width="50%" valign="top"><a href="https://github.com/alshadnjr/bipartite-resonance"><img src="./assets/tile-melodymap.svg" width="100%" alt="MelodyMap"></a><br>Recommends music by comparing listeners across a graph of who played and liked what.<br><sub>Python, NetworkX, Streamlit. <!-- live:repo:bipartite-resonance -->CI passing, updated 26 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/bipartite-resonance"><img src="./assets/tile-melodymap.svg" width="100%" alt="MelodyMap"></a><br>Recommends music by comparing listeners across a graph of who played and liked what.<br><sub>Python, NetworkX, Streamlit. <!-- live:repo:bipartite-resonance -->CI passing, updated 27 Dec<!-- /live --></sub></td>
 </tr>
 </table>
 
@@ -46,11 +46,11 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build full
 
 | Project | Latest change | When |
 | :-- | :-- | :-- |
-| [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [feat: redesign portfolio as an interactive silk experience](https://github.com/alshadnjr/alshadh-portfolio/commit/1641a4fb572ebe23004ae95ec0adf35481a19ff2) | 27 Dec |
-| [safar-mvp](https://github.com/alshadnjr/safar-mvp) | [Rain rehearsal lands on an outdoor stop](https://github.com/alshadnjr/safar-mvp/commit/ed6305688fd3541904053949c68a6d2e4fa4e185) | 27 Dec |
-| [detent-relay](https://github.com/alshadnjr/detent-relay) | [fix: sync SettingsModal formData on open/config load and re-record re…](https://github.com/alshadnjr/detent-relay/commit/a006d0bfc24d87d48fc5e3fbf026a10942c051cd) | 26 Dec |
-| [bipartite-resonance](https://github.com/alshadnjr/bipartite-resonance) | [fix: dedent HTML blocks so Home/Discover render cleanly and re-record…](https://github.com/alshadnjr/bipartite-resonance/commit/72d0f519295fafa6e6088e53fa1c2dd90b469ae6) | 26 Dec |
-| [expense-categorizer](https://github.com/alshadnjr/expense-categorizer) | [chore: harden API validation, fix client audit, add CI, demo, and README](https://github.com/alshadnjr/expense-categorizer/commit/faa8e82bbf2498961e087aaf0046cec73ab5b3f9) | 26 Dec |
+| [minimum-cost-emergency-network](https://github.com/alshadnjr/minimum-cost-emergency-network) | [docs: describe the shared engine and widen the lint check](https://github.com/alshadnjr/minimum-cost-emergency-network/commit/0cda65fa52ca4f9789ecde2426db51ce8c40ab9a) | 27 Dec |
+| [bipartite-resonance](https://github.com/alshadnjr/bipartite-resonance) | [docs: report results on real data and re-record the demo](https://github.com/alshadnjr/bipartite-resonance/commit/bcb8e5d699d636da5a63b8f70a8ee585899f02b4) | 27 Dec |
+| [expense-categorizer](https://github.com/alshadnjr/expense-categorizer) | [feat: learn from corrections, flag uncertain results, and evaluate ho…](https://github.com/alshadnjr/expense-categorizer/commit/9cd38ee61810915388300d7b99da508931691c3f) | 27 Dec |
+| [bookflow](https://github.com/alshadnjr/bookflow) | [feat: let customers reschedule or cancel from a private link](https://github.com/alshadnjr/bookflow/commit/1ba04d4fc06722b02a7510b438a78a497900de01) | 27 Dec |
+| [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [docs: describe the silk redesign in the README](https://github.com/alshadnjr/alshadh-portfolio/commit/757112abafe516dac08121f0beb6c8e20bb45127) | 27 Dec |
 
 <!-- /live -->
 

@@ -1,6 +1,6 @@
 {
- "contributions": 318,
- "mergedPullRequests": 29,
+ "contributions": 341,
+ "mergedPullRequests": 33,
  "days": [
   {
    "date": "2026-10-29",
@@ -240,16 +240,16 @@
   },
   {
    "date": "2026-12-27",
-   "count": 46
+   "count": 69
   }
  ],
  "languages": {
-  "JavaScript": 986056,
+  "JavaScript": 1037868,
   "TypeScript": 1263270,
-  "CSS": 204066,
-  "HTML": 153258,
-  "Dockerfile": 3352,
-  "Python": 877845,
+  "CSS": 204461,
+  "HTML": 153342,
+  "Dockerfile": 3368,
+  "Python": 913443,
   "Shell": 5890,
   "Jupyter Notebook": 4349,
   "Batchfile": 2169
@@ -259,11 +259,11 @@
    "name": "alshadh-portfolio",
    "url": "https://github.com/alshadnjr/alshadh-portfolio",
    "ci": null,
-   "updated": "2026-12-27T07:24:34Z",
+   "updated": "2026-12-27T07:33:47Z",
    "latest": {
-    "message": "feat: redesign portfolio as an interactive silk experience",
-    "date": "2026-12-27T07:24:34Z",
-    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/1641a4fb572ebe23004ae95ec0adf35481a19ff2"
+    "message": "docs: describe the silk redesign in the README",
+    "date": "2026-12-27T07:33:47Z",
+    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/757112abafe516dac08121f0beb6c8e20bb45127"
    }
   },
   {
@@ -281,22 +281,22 @@
    "name": "bipartite-resonance",
    "url": "https://github.com/alshadnjr/bipartite-resonance",
    "ci": "passing",
-   "updated": "2026-12-26T04:39:01Z",
+   "updated": "2026-12-27T11:36:50Z",
    "latest": {
-    "message": "fix: dedent HTML blocks so Home/Discover render cleanly and re-record…",
-    "date": "2026-12-26T04:33:29Z",
-    "url": "https://github.com/alshadnjr/bipartite-resonance/commit/72d0f519295fafa6e6088e53fa1c2dd90b469ae6"
+    "message": "docs: report results on real data and re-record the demo",
+    "date": "2026-12-27T11:30:36Z",
+    "url": "https://github.com/alshadnjr/bipartite-resonance/commit/bcb8e5d699d636da5a63b8f70a8ee585899f02b4"
    }
   },
   {
    "name": "bookflow",
    "url": "https://github.com/alshadnjr/bookflow",
    "ci": "passing",
-   "updated": "2026-12-25T21:30:19Z",
+   "updated": "2026-12-27T10:50:57Z",
    "latest": {
-    "message": "docs: add animated demo GIF under README Demo section",
-    "date": "2026-12-25T21:28:30Z",
-    "url": "https://github.com/alshadnjr/bookflow/commit/1ed13a68353758f7b321746d5d53068c3629dbbd"
+    "message": "feat: let customers reschedule or cancel from a private link",
+    "date": "2026-12-27T10:48:31Z",
+    "url": "https://github.com/alshadnjr/bookflow/commit/1ba04d4fc06722b02a7510b438a78a497900de01"
    }
   },
   {
@@ -325,22 +325,22 @@
    "name": "expense-categorizer",
    "url": "https://github.com/alshadnjr/expense-categorizer",
    "ci": "passing",
-   "updated": "2026-12-26T04:07:04Z",
+   "updated": "2026-12-27T10:59:51Z",
    "latest": {
-    "message": "chore: harden API validation, fix client audit, add CI, demo, and README",
-    "date": "2026-12-25T21:36:44Z",
-    "url": "https://github.com/alshadnjr/expense-categorizer/commit/faa8e82bbf2498961e087aaf0046cec73ab5b3f9"
+    "message": "feat: learn from corrections, flag uncertain results, and evaluate ho…",
+    "date": "2026-12-27T10:57:30Z",
+    "url": "https://github.com/alshadnjr/expense-categorizer/commit/9cd38ee61810915388300d7b99da508931691c3f"
    }
   },
   {
    "name": "minimum-cost-emergency-network",
    "url": "https://github.com/alshadnjr/minimum-cost-emergency-network",
    "ci": "passing",
-   "updated": "2026-12-25T21:28:32Z",
+   "updated": "2026-12-27T11:59:48Z",
    "latest": {
-    "message": "docs: embed 60s demo GIF in README with MP4 link",
-    "date": "2026-12-25T21:26:57Z",
-    "url": "https://github.com/alshadnjr/minimum-cost-emergency-network/commit/61a252d71a7d6e68a25d78b4a1c111cd36144882"
+    "message": "docs: describe the shared engine and widen the lint check",
+    "date": "2026-12-27T11:55:06Z",
+    "url": "https://github.com/alshadnjr/minimum-cost-emergency-network/commit/0cda65fa52ca4f9789ecde2426db51ce8c40ab9a"
    }
   },
   {
