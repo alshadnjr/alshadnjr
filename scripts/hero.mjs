@@ -39,7 +39,7 @@ ${kf('run', { 0: 'stroke-dashoffset:24', '50,100': 'stroke-dashoffset:-102' })}
 .r{stroke:${P.red.mist};stroke-width:1.4;stroke-opacity:.55;fill:none;animation:mi ${LOOP}s linear infinite}`;
   return svg({
     w, h, css,
-    title: 'Alshadh. Full-stack, machine learning and IoT. Jain University, Bengaluru. Open to internships.',
+    title: 'Alshadh. AI engineering, full-stack and IoT. Jain University, Bengaluru. Open to internships.',
     desc: 'Silk threads ripple behind the name while the colours move through five palettes: red, rose, violet, blue and green.',
     body: `<defs><path id="sa" d="${sheet(silk.a)}"/><path id="sb" d="${sheet(silk.b)}"/></defs>
 <rect class="bg" width="${w}" height="${h}"/>
@@ -52,7 +52,7 @@ ${word}${groove}`,
 
 export const heroWide = () => hero({
   w: 880, h: 500, head: { h: 54, size: 17 }, rules: 'M330 0V54M622 0V54',
-  cells: [['Full-stack, machine learning, IoT', 24, 33], ['Jain University, Bengaluru', 354, 33], ['Open to internships', 646, 33]],
+  cells: [['AI engineering, full-stack, IoT', 24, 33], ['Jain University, Bengaluru', 354, 33], ['Open to internships', 646, 33]],
   name: { x: 24, y: 296, h: 180, s: 37, g: 3, gap: 13 },
   silk: { sw: 1.1, pa: 880, pb: 660, ta: 26, tb: 34, mid: 240,
     a: { period: 880, top: 90, lines: 34, gap: 9, amp: 62, twist: 0.115 },
@@ -60,7 +60,7 @@ export const heroWide = () => hero({
 });
 export const heroSlim = () => hero({
   w: 440, h: 440, head: { h: 100, size: 18 }, rules: 'M0 50H440M190 50V100',
-  cells: [['Full-stack, machine learning, IoT', 18, 32], ['Jain University', 18, 82], ['Open to internships', 208, 82]],
+  cells: [['AI engineering, full-stack, IoT', 18, 32], ['Jain University', 18, 82], ['Open to internships', 208, 82]],
   name: { x: 18, y: 304, h: 118, s: 18.5, g: 1.8, gap: 8 },
   silk: { sw: 0.9, pa: 440, pb: 330, ta: 20, tb: 27, mid: 250,
     a: { period: 440, top: 125, lines: 30, gap: 8, amp: 38, twist: 0.12 },

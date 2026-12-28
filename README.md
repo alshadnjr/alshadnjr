@@ -1,6 +1,6 @@
-<a href="https://alshadh-portfolio.vercel.app"><picture><source media="(max-width: 600px)" srcset="./assets/hero-slim.svg"><img src="./assets/hero.svg" width="100%" alt="Alshadh. Full-stack, machine learning and IoT. Jain University, Bengaluru. Open to internships."></picture></a>
+<a href="https://alshadh-portfolio.vercel.app"><picture><source media="(max-width: 600px)" srcset="./assets/hero-slim.svg"><img src="./assets/hero.svg" width="100%" alt="Alshadh. AI engineering, full-stack and IoT. Jain University, Bengaluru. Open to internships."></picture></a>
 
-I'm a computer science (IoT) student at Jain University, Bengaluru. I build full-stack apps, machine learning tools and developer utilities, and I like shipping things people can open and try.
+I'm a computer science (IoT) student at Jain University, Bengaluru. I build tools that make AI apps easier to debug and safer to use, along with full-stack apps and machine learning projects. I like shipping things people can open and try.
 
 <p align="center"><a href="https://alshadh-portfolio.vercel.app"><img src="./assets/btn-portfolio.svg" width="32%" alt="Portfolio website"></a>&nbsp;<a href="https://alshadh-portfolio.vercel.app/assets/Alshadh-Resume.pdf"><img src="./assets/btn-resume.svg" width="32%" alt="Résumé (PDF)"></a>&nbsp;<a href="mailto:alshadnjr@gmail.com"><img src="./assets/btn-email.svg" width="32%" alt="Email me"></a></p>
 
@@ -40,7 +40,7 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build full
 
 ## What I work with
 
-<picture><source media="(max-width: 600px)" srcset="./assets/skills-slim.svg"><img src="./assets/skills.svg" width="100%" alt="Web: React, Next.js, TypeScript, Node.js, Express, MongoDB, Prisma, Electron. AI and ML: PyTorch, scikit-learn, LightGBM, YOLOv8, OpenCV, FastAPI, NetworkX. IoT and systems: Socket.IO, sensor telemetry, Docker, GitHub Actions, Shell, Vercel."></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/skills-slim.svg"><img src="./assets/skills.svg" width="100%" alt="Web: React, Next.js, TypeScript, Node.js, Express, MongoDB, PostgreSQL, Prisma, Three.js, Electron. AI and ML: LLM apps, RAG, MCP, PyTorch, scikit-learn, LightGBM, YOLOv8, OpenCV, FastAPI, NetworkX. IoT and systems: Socket.IO, sensor telemetry, Docker, GitHub Actions, Shell, Vercel."></picture>
 
 ## Live from GitHub
 

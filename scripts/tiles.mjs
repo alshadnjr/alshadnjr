@@ -76,8 +76,8 @@ function button(label, f) {
 }
 
 const SKILLS = [
-  ['Web', ['React', 'Next.js', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'Prisma', 'Electron']],
-  ['AI and ML', ['PyTorch', 'scikit-learn', 'LightGBM', 'YOLOv8', 'OpenCV', 'FastAPI', 'NetworkX']],
+  ['Web', ['React', 'Next.js', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'PostgreSQL', 'Prisma', 'Three.js', 'Electron']],
+  ['AI and ML', ['LLM apps', 'RAG', 'MCP', 'PyTorch', 'scikit-learn', 'LightGBM', 'YOLOv8', 'OpenCV', 'FastAPI', 'NetworkX']],
   ['IoT and systems', ['Socket.IO', 'Sensor telemetry', 'Docker', 'GitHub Actions', 'Shell', 'Vercel']],
 ];
 // Rough advance widths, so textLength barely has to stretch anything.
