@@ -1,11 +1,7 @@
 {
- "contributions": 348,
- "mergedPullRequests": 34,
+ "contributions": 384,
+ "mergedPullRequests": 36,
  "days": [
-  {
-   "date": "2026-10-29",
-   "count": 0
-  },
   {
    "date": "2026-10-30",
    "count": 0
@@ -240,13 +236,17 @@
   },
   {
    "date": "2026-12-27",
-   "count": 76
+   "count": 104
+  },
+  {
+   "date": "2026-12-28",
+   "count": 8
   }
  ],
  "languages": {
   "JavaScript": 1153832,
-  "TypeScript": 1526776,
-  "CSS": 246216,
+  "TypeScript": 1534048,
+  "CSS": 246347,
   "HTML": 156516,
   "Dockerfile": 3368,
   "Python": 989357,
@@ -258,9 +258,13 @@
   {
    "name": "agent-undo",
    "url": "https://github.com/alshadnjr/agent-undo",
-   "ci": "failing",
-   "updated": null,
-   "latest": null
+   "ci": "passing",
+   "updated": "2026-12-28T05:49:01Z",
+   "latest": {
+    "message": "docs: point security reports to GitHub's private form",
+    "date": "2026-12-28T05:49:01Z",
+    "url": "https://github.com/alshadnjr/agent-undo/commit/5a125bf145c789e924fe6064eb0f88fd9cf9445b"
+   }
   },
   {
    "name": "alshadh-portfolio",
@@ -343,8 +347,12 @@
    "name": "llm-bug-hunt",
    "url": "https://github.com/alshadnjr/llm-bug-hunt",
    "ci": "passing",
-   "updated": null,
-   "latest": null
+   "updated": "2026-12-28T05:35:41Z",
+   "latest": {
+    "message": "chore: pin every action, and let the website load only its own files",
+    "date": "2026-12-28T05:35:41Z",
+    "url": "https://github.com/alshadnjr/llm-bug-hunt/commit/8cd9f201ecddfb9c1e7044ab7c0caafd5692f18b"
+   }
   },
   {
    "name": "minimum-cost-emergency-network",

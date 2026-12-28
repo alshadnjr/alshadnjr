@@ -46,11 +46,11 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build full
 
 | Project | Latest change | When |
 | :-- | :-- | :-- |
+| [agent-undo](https://github.com/alshadnjr/agent-undo) | [docs: point security reports to GitHub's private form](https://github.com/alshadnjr/agent-undo/commit/5a125bf145c789e924fe6064eb0f88fd9cf9445b) | 28 Dec |
+| [llm-bug-hunt](https://github.com/alshadnjr/llm-bug-hunt) | [chore: pin every action, and let the website load only its own files](https://github.com/alshadnjr/llm-bug-hunt/commit/8cd9f201ecddfb9c1e7044ab7c0caafd5692f18b) | 28 Dec |
 | [detent-relay](https://github.com/alshadnjr/detent-relay) | [docs: say exactly what is tested on macOS](https://github.com/alshadnjr/detent-relay/commit/abfb54cab4f6e283dc9e3d2849b3049200112f03) | 27 Dec |
 | [minimum-cost-emergency-network](https://github.com/alshadnjr/minimum-cost-emergency-network) | [docs: describe the shared engine and widen the lint check](https://github.com/alshadnjr/minimum-cost-emergency-network/commit/0cda65fa52ca4f9789ecde2426db51ce8c40ab9a) | 27 Dec |
 | [bipartite-resonance](https://github.com/alshadnjr/bipartite-resonance) | [docs: report results on real data and re-record the demo](https://github.com/alshadnjr/bipartite-resonance/commit/bcb8e5d699d636da5a63b8f70a8ee585899f02b4) | 27 Dec |
-| [expense-categorizer](https://github.com/alshadnjr/expense-categorizer) | [feat: learn from corrections, flag uncertain results, and evaluate ho…](https://github.com/alshadnjr/expense-categorizer/commit/9cd38ee61810915388300d7b99da508931691c3f) | 27 Dec |
-| [bookflow](https://github.com/alshadnjr/bookflow) | [feat: let customers reschedule or cancel from a private link](https://github.com/alshadnjr/bookflow/commit/1ba04d4fc06722b02a7510b438a78a497900de01) | 27 Dec |
 
 <!-- /live -->
 
