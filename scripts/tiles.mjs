@@ -1,4 +1,4 @@
-// Project tiles, buttons and skill ribbons. Patterns are pure fabric: pleats, twill, weave, moiré.
+// Project tiles, buttons and skill ribbons. Patterns are pure fabric: pleats, twill, weave, moiré, stitching.
 import { P, esc, kf, n1, sheet, svg, tile } from './kit.mjs';
 
 const W = 400, H = 220, FLOOR = 158;
@@ -38,6 +38,21 @@ ${kf('x1', { 0: 'transform:translateX(0)', 100: 'transform:translateX(-400px)' }
   spool: (a, b) => ({
     css: `.w{transform-origin:200px 79px;animation:turn 40s linear infinite}.w2{animation-duration:56s;animation-direction:reverse}${kf('turn', { 0: 'transform:rotate(0)', 100: 'transform:rotate(360deg)' })}`,
     body: `<g class="w" fill="none" stroke="${a}" stroke-width="1.6">${range(30, (i) => `<ellipse cx="200" cy="79" rx="232" ry="62" transform="rotate(${i * 6} 200 79)"/>`)}</g><g class="w w2" fill="none" stroke="${b}" stroke-width="1.6">${range(18, (i) => `<ellipse cx="200" cy="79" rx="120" ry="30" transform="rotate(${i * 10} 200 79)"/>`)}</g>`,
+  }),
+  snag: (a, b) => {
+    // Neat rows of thread, with one that has come loose and gets pulled straight.
+    const loose = 'M0 79H176C196 79 186 26 208 26S220 132 238 132S232 79 252 79H400', neat = 'M0 79H176C196 79 186 79 208 79S220 79 238 79S232 79 252 79H400';
+    return {
+      css: `.t{fill:none;stroke:${b};stroke-width:3.2}.l{fill:none;stroke:${a};stroke-width:5.5;stroke-linecap:round;animation:pull 8s cubic-bezier(.5,0,.2,1) infinite}${kf('pull', { '0,30,100': `d:path("${loose}")`, '46,78': `d:path("${neat}")` })}
+.r{animation:sway 6s ease-in-out infinite alternate}${kf('sway', { 0: 'transform:translateX(-14px)', 100: 'transform:translateX(14px)' })}`,
+      body: `<g class="t">${range(15, (i) => i === 7 ? '' : `<path class="r" style="animation-delay:${(-i * 0.7).toFixed(1)}s" stroke-dasharray="26 5" d="M-31 ${9 + i * 10}H431"/>`)}</g><path class="l" d="${loose}"/>`,
+    };
+  },
+  stitch: (a, b) => ({
+    // Each seam is sewn, unpicked back the way it came, then sewn again.
+    css: `.q{fill:none;stroke:${b};stroke-width:1.6;stroke-dasharray:3 7}.z{fill:none;stroke:${a};stroke-width:7;stroke-linecap:round;stroke-dasharray:17 15}
+.m{animation:sew 9s cubic-bezier(.6,0,.3,1) infinite}${kf('sew', { '0,12,88,100': 'transform:translateX(0)', '44,56': 'transform:translateX(-330px)' })}`,
+    body: `<defs>${range(6, (i) => `<clipPath id="c${i}"><rect class="m" style="animation-delay:${(-i * 0.45).toFixed(2)}s" width="400" height="${FLOOR}"/></clipPath>`)}</defs>${range(6, (i) => { const d = `M8 ${17 + i * 25}H392`; return `<path class="q" d="${d}"/><path class="z" clip-path="url(#c${i})" stroke-dashoffset="${i % 2 * 16}" d="${d}"/>`; })}`,
   }),
 };
 
@@ -90,6 +105,8 @@ export default {
   'tile-pii-shield.svg': project('PII Shield', 'drape', blue.mist, blue.deep, blue.strong, blue.soft),
   'tile-safar.svg': project('SAFAR', 'pleats', green.deep, green.mist, green.strong, green.soft),
   'tile-tidelint.svg': project('Tidelint', 'spool', violet.strong, violet.mist, violet.mist, violet.deep),
+  'tile-bug-hunt.svg': project('LLM Bug Hunt', 'snag', violet.mist, violet.deep, violet.strong, violet.soft),
+  'tile-agent-undo.svg': project('Agent Undo', 'stitch', green.strong, green.mist, green.mist, green.soft),
   'tile-detent.svg': project('Detent Relay', 'weave', rose.mist, rose.deep, rose.soft, rose.strong),
   'tile-melodymap.svg': project('MelodyMap', 'twill', blue.strong, blue.mist, blue.deep, blue.soft),
   'btn-portfolio.svg': button('Portfolio', red),

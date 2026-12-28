@@ -16,6 +16,10 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build full
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/tidelint"><img src="./assets/tile-tidelint.svg" width="100%" alt="Tidelint"></a><br>A self-hosted toolbox for cleaning, deduplicating, converting and masking CSV, Excel and JSON files.<br><sub>TypeScript, Python, FastAPI. <!-- live:repo:tidelint -->CI passing, updated 22 Dec<!-- /live --></sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/llm-bug-hunt"><img src="./assets/tile-bug-hunt.svg" width="100%" alt="LLM Bug Hunt"></a><br>Small AI apps, broken on purpose. Find the bug, fix it, and run the tests to prove it. <a href="https://alshadnjr.github.io/llm-bug-hunt/">Try it live</a>.<br><sub>Python, React. <!-- live:repo:llm-bug-hunt -->CI passing, updated 28 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/agent-undo"><img src="./assets/tile-agent-undo.svg" width="100%" alt="Agent Undo"></a><br>An undo button for AI agents. Shows what they are about to change in Postgres or your files, then lets you approve it and take it back. <a href="https://alshadnjr.github.io/agent-undo/">Try it live</a>.<br><sub>TypeScript, Postgres, MCP. <!-- live:repo:agent-undo -->CI passing, updated 28 Dec<!-- /live --></sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/detent-relay"><img src="./assets/tile-detent.svg" width="100%" alt="Detent Relay"></a><br>A desktop gear shifter for switching Gemini CLI models, with spring physics and synthesised gearbox sounds.<br><sub>Electron, React, tmux. <!-- live:repo:detent-relay -->CI passing, updated 27 Dec<!-- /live --></sub></td>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/bipartite-resonance"><img src="./assets/tile-melodymap.svg" width="100%" alt="MelodyMap"></a><br>Recommends music by comparing listeners across a graph of who played and liked what.<br><sub>Python, NetworkX, Streamlit. <!-- live:repo:bipartite-resonance -->CI passing, updated 27 Dec<!-- /live --></sub></td>
 </tr>
