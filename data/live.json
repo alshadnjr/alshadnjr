@@ -1,6 +1,6 @@
 {
- "contributions": 386,
- "mergedPullRequests": 36,
+ "contributions": 431,
+ "mergedPullRequests": 41,
  "days": [
   {
    "date": "2026-10-30",
@@ -192,7 +192,7 @@
   },
   {
    "date": "2026-12-16",
-   "count": 40
+   "count": 42
   },
   {
    "date": "2026-12-17",
@@ -240,16 +240,16 @@
   },
   {
    "date": "2026-12-28",
-   "count": 9
+   "count": 52
   }
  ],
  "languages": {
-  "JavaScript": 1154421,
-  "TypeScript": 1545107,
-  "CSS": 246347,
-  "HTML": 156516,
+  "JavaScript": 1255755,
+  "TypeScript": 1738214,
+  "CSS": 270041,
+  "HTML": 169568,
   "Dockerfile": 3368,
-  "Python": 989357,
+  "Python": 1103585,
   "Shell": 6275,
   "Jupyter Notebook": 4349,
   "Batchfile": 2169
@@ -258,7 +258,7 @@
   {
    "name": "agent-undo",
    "url": "https://github.com/alshadnjr/agent-undo",
-   "ci": "passing",
+   "ci": "failing",
    "updated": "2026-12-28T05:49:01Z",
    "latest": {
     "message": "docs: point security reports to GitHub's private form",
@@ -270,22 +270,22 @@
    "name": "alshadh-portfolio",
    "url": "https://github.com/alshadnjr/alshadh-portfolio",
    "ci": null,
-   "updated": "2026-12-27T07:33:47Z",
+   "updated": "2026-12-28T08:34:35Z",
    "latest": {
-    "message": "docs: describe the silk redesign in the README",
-    "date": "2026-12-27T07:33:47Z",
-    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/757112abafe516dac08121f0beb6c8e20bb45127"
+    "message": "feat: add LLM Bug Hunt and Agent Undo, and lead with AI engineering",
+    "date": "2026-12-28T08:34:35Z",
+    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/c1597d513a2ca4b3cdbf1227ad1778149180ec04"
    }
   },
   {
    "name": "alshadnjr",
    "url": "https://github.com/alshadnjr/alshadnjr",
    "ci": null,
-   "updated": "2026-12-28T08:24:01Z",
+   "updated": "2026-12-28T08:31:51Z",
    "latest": {
-    "message": "feat: add LLM Bug Hunt and Agent Undo tiles",
-    "date": "2026-12-28T08:24:01Z",
-    "url": "https://github.com/alshadnjr/alshadnjr/commit/fcdd747ef434fcdb8c8c6fd34cc7baaaa257b0b6"
+    "message": "docs: lead the profile with AI engineering",
+    "date": "2026-12-28T08:31:51Z",
+    "url": "https://github.com/alshadnjr/alshadnjr/commit/c9a0bf98dd50e4160c08ffea55f78cf1d0be9267"
    }
   },
   {
@@ -344,6 +344,28 @@
    }
   },
   {
+   "name": "live-schematic",
+   "url": "https://github.com/alshadnjr/live-schematic",
+   "ci": null,
+   "updated": "2026-12-28T18:20:39Z",
+   "latest": {
+    "message": "Start the Live Schematic project",
+    "date": "2026-12-28T18:20:39Z",
+    "url": "https://github.com/alshadnjr/live-schematic/commit/cec981193fbbe5792291ca7c9158adaa16da0f2d"
+   }
+  },
+  {
+   "name": "living-factory",
+   "url": "https://github.com/alshadnjr/living-factory",
+   "ci": "failing",
+   "updated": "2026-12-28T19:55:25Z",
+   "latest": {
+    "message": "Hold on to a problem that was found while it lasts",
+    "date": "2026-12-28T19:55:25Z",
+    "url": "https://github.com/alshadnjr/living-factory/commit/260b7abf29ab7dcb01fcea3d1b0d38fc7b988bdd"
+   }
+  },
+  {
    "name": "llm-bug-hunt",
    "url": "https://github.com/alshadnjr/llm-bug-hunt",
    "ci": "passing",
@@ -366,25 +388,36 @@
    }
   },
   {
+   "name": "paritylens",
+   "url": "https://github.com/alshadnjr/paritylens",
+   "ci": "failing",
+   "updated": "2026-12-28T19:05:58Z",
+   "latest": {
+    "message": "Check the right Python file on the live site",
+    "date": "2026-12-28T19:05:58Z",
+    "url": "https://github.com/alshadnjr/paritylens/commit/c652256703fe914bd896e89da88b76a6edd9fb94"
+   }
+  },
+  {
    "name": "pii-shield",
    "url": "https://github.com/alshadnjr/pii-shield",
    "ci": "passing",
-   "updated": "2026-12-16T17:06:49Z",
+   "updated": "2026-12-28T18:43:45Z",
    "latest": {
-    "message": "docs: restructure README with badges, TOC, security table, and detail…",
-    "date": "2026-12-16T17:05:24Z",
-    "url": "https://github.com/alshadnjr/pii-shield/commit/74e525199201c29d89b78109d86bd5583c8e7cf4"
+    "message": "docs: link the live demo",
+    "date": "2026-12-28T18:43:45Z",
+    "url": "https://github.com/alshadnjr/pii-shield/commit/8444d629e8c6799f4233af6a57c1c94c3578941c"
    }
   },
   {
    "name": "replaylab-ai",
    "url": "https://github.com/alshadnjr/replaylab-ai",
    "ci": "passing",
-   "updated": "2026-12-15T20:41:41Z",
+   "updated": "2026-12-28T16:59:54Z",
    "latest": {
-    "message": "Update README.md",
-    "date": "2026-12-15T20:41:41Z",
-    "url": "https://github.com/alshadnjr/replaylab-ai/commit/baadc16f80ff6a27e596eb61b40cdfbf606fc170"
+    "message": "Release 0.2.0 and make the example agent work with real models",
+    "date": "2026-12-28T16:59:54Z",
+    "url": "https://github.com/alshadnjr/replaylab-ai/commit/75531bf094b0ba0a8be0614014cc58dafc4691e4"
    }
   },
   {

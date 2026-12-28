@@ -8,8 +8,8 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/alshadnjr/replaylab-ai"><img src="./assets/tile-replaylab.svg" width="100%" alt="Replaylab AI"></a><br>Turns a failed AI agent run into a CI test. Records each step, lets you fork from any of them, and replays the fix.<br><sub>TypeScript, SQLite. <!-- live:repo:replaylab-ai -->CI passing, updated 16 Dec<!-- /live --></sub></td>
-<td width="50%" valign="top"><a href="https://github.com/alshadnjr/pii-shield"><img src="./assets/tile-pii-shield.svg" width="100%" alt="PII Shield"></a><br>A local proxy that masks emails, phone numbers, PAN and Aadhaar before a prompt reaches an AI model, then restores them.<br><sub>JavaScript, Node.js. <!-- live:repo:pii-shield -->CI passing, updated 16 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/replaylab-ai"><img src="./assets/tile-replaylab.svg" width="100%" alt="Replaylab AI"></a><br>Turns a failed AI agent run into a CI test. Records each step, lets you fork from any of them, and replays the fix.<br><sub>TypeScript, SQLite. <!-- live:repo:replaylab-ai -->CI passing, updated 28 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/pii-shield"><img src="./assets/tile-pii-shield.svg" width="100%" alt="PII Shield"></a><br>A local proxy that masks emails, phone numbers, PAN and Aadhaar before a prompt reaches an AI model, then restores them.<br><sub>JavaScript, Node.js. <!-- live:repo:pii-shield -->CI passing, updated 29 Dec<!-- /live --></sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/safar-mvp"><img src="./assets/tile-safar.svg" width="100%" alt="SAFAR"></a><br>A trip planner for India that rearranges your day when it rains. Team project for Smart India Hackathon 2026. <a href="https://safar-mvp-ivory.vercel.app">Try it live</a>.<br><sub>TypeScript, Gemini. <!-- live:repo:safar-mvp -->CI passing, updated 27 Dec<!-- /live --></sub></td>
@@ -17,7 +17,7 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/llm-bug-hunt"><img src="./assets/tile-bug-hunt.svg" width="100%" alt="LLM Bug Hunt"></a><br>Small AI apps, broken on purpose. Find the bug, fix it, and run the tests to prove it. <a href="https://alshadnjr.github.io/llm-bug-hunt/">Try it live</a>.<br><sub>Python, React. <!-- live:repo:llm-bug-hunt -->CI passing, updated 28 Dec<!-- /live --></sub></td>
-<td width="50%" valign="top"><a href="https://github.com/alshadnjr/agent-undo"><img src="./assets/tile-agent-undo.svg" width="100%" alt="Agent Undo"></a><br>An undo button for AI agents. Shows what they are about to change in Postgres or your files, then lets you approve it and take it back. <a href="https://alshadnjr.github.io/agent-undo/">Try it live</a>.<br><sub>TypeScript, Postgres, MCP. <!-- live:repo:agent-undo -->CI passing, updated 28 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/agent-undo"><img src="./assets/tile-agent-undo.svg" width="100%" alt="Agent Undo"></a><br>An undo button for AI agents. Shows what they are about to change in Postgres or your files, then lets you approve it and take it back. <a href="https://alshadnjr.github.io/agent-undo/">Try it live</a>.<br><sub>TypeScript, Postgres, MCP. <!-- live:repo:agent-undo -->CI failing, updated 28 Dec<!-- /live --></sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/detent-relay"><img src="./assets/tile-detent.svg" width="100%" alt="Detent Relay"></a><br>A desktop gear shifter for switching Gemini CLI models, with spring physics and synthesised gearbox sounds.<br><sub>Electron, React, tmux. <!-- live:repo:detent-relay -->CI passing, updated 27 Dec<!-- /live --></sub></td>
@@ -50,11 +50,11 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 
 | Project | Latest change | When |
 | :-- | :-- | :-- |
-| [agent-undo](https://github.com/alshadnjr/agent-undo) | [docs: point security reports to GitHub's private form](https://github.com/alshadnjr/agent-undo/commit/5a125bf145c789e924fe6064eb0f88fd9cf9445b) | 28 Dec |
-| [llm-bug-hunt](https://github.com/alshadnjr/llm-bug-hunt) | [chore: pin every action, and let the website load only its own files](https://github.com/alshadnjr/llm-bug-hunt/commit/8cd9f201ecddfb9c1e7044ab7c0caafd5692f18b) | 28 Dec |
-| [detent-relay](https://github.com/alshadnjr/detent-relay) | [docs: say exactly what is tested on macOS](https://github.com/alshadnjr/detent-relay/commit/abfb54cab4f6e283dc9e3d2849b3049200112f03) | 27 Dec |
-| [minimum-cost-emergency-network](https://github.com/alshadnjr/minimum-cost-emergency-network) | [docs: describe the shared engine and widen the lint check](https://github.com/alshadnjr/minimum-cost-emergency-network/commit/0cda65fa52ca4f9789ecde2426db51ce8c40ab9a) | 27 Dec |
-| [bipartite-resonance](https://github.com/alshadnjr/bipartite-resonance) | [docs: report results on real data and re-record the demo](https://github.com/alshadnjr/bipartite-resonance/commit/bcb8e5d699d636da5a63b8f70a8ee585899f02b4) | 27 Dec |
+| [living-factory](https://github.com/alshadnjr/living-factory) | [Hold on to a problem that was found while it lasts](https://github.com/alshadnjr/living-factory/commit/260b7abf29ab7dcb01fcea3d1b0d38fc7b988bdd) | 29 Dec |
+| [paritylens](https://github.com/alshadnjr/paritylens) | [Check the right Python file on the live site](https://github.com/alshadnjr/paritylens/commit/c652256703fe914bd896e89da88b76a6edd9fb94) | 29 Dec |
+| [pii-shield](https://github.com/alshadnjr/pii-shield) | [docs: link the live demo](https://github.com/alshadnjr/pii-shield/commit/8444d629e8c6799f4233af6a57c1c94c3578941c) | 29 Dec |
+| [live-schematic](https://github.com/alshadnjr/live-schematic) | [Start the Live Schematic project](https://github.com/alshadnjr/live-schematic/commit/cec981193fbbe5792291ca7c9158adaa16da0f2d) | 28 Dec |
+| [replaylab-ai](https://github.com/alshadnjr/replaylab-ai) | [Release 0.2.0 and make the example agent work with real models](https://github.com/alshadnjr/replaylab-ai/commit/75531bf094b0ba0a8be0614014cc58dafc4691e4) | 28 Dec |
 
 <!-- /live -->
 
