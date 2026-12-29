@@ -139,7 +139,7 @@ export default {
   'tile-safar.svg': project('SAFAR', 'pleats', green.deep, green.mist, green.strong, green.soft),
   'tile-tidelint.svg': project('Tidelint', 'spool', violet.strong, violet.mist, violet.mist, violet.deep),
   'tile-bug-hunt.svg': project('LLM Bug Hunt', 'snag', violet.mist, violet.deep, violet.strong, violet.soft),
-  'tile-agent-undo.svg': project('Agent Undo', 'stitch', green.strong, green.mist, green.mist, green.soft),
+  'tile-undomino.svg': project('Undomino', 'stitch', green.strong, green.mist, green.mist, green.soft),
   'tile-paritylens.svg': project('ParityLens', 'pair', rose.strong, rose.mist, rose.mist, rose.soft),
   'tile-living-factory.svg': project('Living Factory', 'loom', blue.deep, blue.mist, blue.strong, blue.soft),
   'tile-live-schematic.svg': project('Live Schematic', 'circuit', violet.deep, violet.mist, violet.mist, violet.strong),
