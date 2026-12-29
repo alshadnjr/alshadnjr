@@ -17,7 +17,7 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/llm-bug-hunt"><img src="./assets/tile-bug-hunt.svg" width="100%" alt="LLM Bug Hunt"></a><br>Small AI apps, broken on purpose. Find the bug, fix it, and run the tests to prove it. <a href="https://alshadnjr.github.io/llm-bug-hunt/">Try it live</a>.<br><sub>Python, React. <!-- live:repo:llm-bug-hunt -->CI passing, updated 28 Dec<!-- /live --></sub></td>
-<td width="50%" valign="top"><a href="https://github.com/alshadnjr/undomino"><img src="./assets/tile-undomino.svg" width="100%" alt="Undomino"></a><br>An undo button for AI agents. Shows what they are about to change in Postgres or your files, then lets you approve it and take it back. <a href="https://alshadnjr.github.io/undomino/">Try it live</a>.<br><sub>TypeScript, Postgres, MCP. <!-- live:repo:undomino -->CI failing, updated 28 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/undomino"><img src="./assets/tile-undomino.svg" width="100%" alt="Undomino"></a><br>An undo button for AI agents. Shows what they are about to change in Postgres or your files, then lets you approve it and take it back. <a href="https://alshadnjr.github.io/undomino/">Try it live</a>.<br><sub>TypeScript, Postgres, MCP. <!-- live:repo:undomino -->CI passing, updated 29 Dec<!-- /live --></sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/paritylens"><img src="./assets/tile-paritylens.svg" width="100%" alt="ParityLens"></a><br>Runs the old and new version of your Python on the same inputs, then shows the simplest one where they differ. <a href="https://alshadnjr.github.io/paritylens/">Try it live</a>.<br><sub>Python, GitHub Actions. <!-- live:repo:paritylens -->CI passing, updated 29 Dec<!-- /live --></sub></td>
@@ -57,11 +57,11 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 
 | Project | Latest change | When |
 | :-- | :-- | :-- |
-| [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [feat: add live links for Replaylab and PII Shield](https://github.com/alshadnjr/alshadh-portfolio/commit/cb2959633d2281433c46167f7ebfee66fad33d61) | 29 Dec |
+| [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [feat: rename Agent Undo to Undomino](https://github.com/alshadnjr/alshadh-portfolio/commit/10ff3ac714a393f64b1785a51df43d8ccef150e1) | 29 Dec |
+| [undomino](https://github.com/alshadnjr/undomino) | [feat!: rename the project from Agent Undo to Undomino](https://github.com/alshadnjr/undomino/commit/d5de1383caf76a7381bda3a676ca840964f362cb) | 29 Dec |
+| [skinguard-ai](https://github.com/alshadnjr/skinguard-ai) | [Say plainly that SkinGuard AI is a demo, not a health tool](https://github.com/alshadnjr/skinguard-ai/commit/d99326045523e9bb05aeac7cb0a3cdf2a7b65328) | 29 Dec |
 | [pii-shield](https://github.com/alshadnjr/pii-shield) | [Use everyday words in the playground](https://github.com/alshadnjr/pii-shield/commit/9e0f5695d6fbbf119008640cd310897e42b6cd40) | 29 Dec |
 | [replaylab-ai](https://github.com/alshadnjr/replaylab-ai) | [Add a try-it box to the first screen and improve the phone view](https://github.com/alshadnjr/replaylab-ai/commit/6633c255ba25b81b94a7468c8e21ade67ce47656) | 29 Dec |
-| [living-factory](https://github.com/alshadnjr/living-factory) | [Hide machine names when the browser can't show the 3D picture](https://github.com/alshadnjr/living-factory/commit/a5969e96ebc52fdbebc2224e29c04e60f4b9fbe4) | 29 Dec |
-| [paritylens](https://github.com/alshadnjr/paritylens) | [Fix what a review found: copy link fallback, instant examples, cleare…](https://github.com/alshadnjr/paritylens/commit/d786c141437398af62b6e0052469fdda08a5cc47) | 29 Dec |
 
 <!-- /live -->
 

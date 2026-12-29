@@ -1,6 +1,6 @@
 {
- "contributions": 476,
- "mergedPullRequests": 48,
+ "contributions": 493,
+ "mergedPullRequests": 51,
  "days": [
   {
    "date": "2026-10-31",
@@ -232,60 +232,49 @@
   },
   {
    "date": "2026-12-27",
-   "count": 105
+   "count": 107
   },
   {
    "date": "2026-12-28",
-   "count": 60
+   "count": 61
   },
   {
    "date": "2026-12-29",
-   "count": 37
+   "count": 51
   }
  ],
  "languages": {
-  "JavaScript": 1263982,
-  "TypeScript": 2116325,
-  "CSS": 319214,
-  "HTML": 195003,
+  "JavaScript": 1280815,
+  "TypeScript": 2153134,
+  "CSS": 334850,
+  "HTML": 195015,
   "Dockerfile": 3368,
-  "Python": 1107039,
+  "Python": 1049480,
   "Shell": 6275,
   "Jupyter Notebook": 4349,
   "Batchfile": 2169
  },
  "repos": [
   {
-   "name": "undomino",
-   "url": "https://github.com/alshadnjr/undomino",
-   "ci": "failing",
-   "updated": "2026-12-28T05:49:01Z",
-   "latest": {
-    "message": "docs: point security reports to GitHub's private form",
-    "date": "2026-12-28T05:49:01Z",
-    "url": "https://github.com/alshadnjr/undomino/commit/5a125bf145c789e924fe6064eb0f88fd9cf9445b"
-   }
-  },
-  {
    "name": "alshadh-portfolio",
    "url": "https://github.com/alshadnjr/alshadh-portfolio",
    "ci": null,
-   "updated": "2026-12-29T09:47:35Z",
+   "updated": "2026-12-29T13:16:55Z",
    "latest": {
-    "message": "feat: add live links for Replaylab and PII Shield",
-    "date": "2026-12-29T09:47:35Z",
-    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/cb2959633d2281433c46167f7ebfee66fad33d61"
+    "message": "feat: rename Agent Undo to Undomino",
+    "date": "2026-12-29T13:11:34Z",
+    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/10ff3ac714a393f64b1785a51df43d8ccef150e1"
    }
   },
   {
    "name": "alshadnjr",
    "url": "https://github.com/alshadnjr/alshadnjr",
    "ci": null,
-   "updated": "2026-12-29T09:47:30Z",
+   "updated": "2026-12-29T13:16:51Z",
    "latest": {
-    "message": "docs: add live links for Replaylab and PII Shield",
-    "date": "2026-12-29T09:47:30Z",
-    "url": "https://github.com/alshadnjr/alshadnjr/commit/ee6a02116af2f2d74dd9094e00794e60dd3aa488"
+    "message": "docs: rename Agent Undo to Undomino",
+    "date": "2026-12-29T13:11:34Z",
+    "url": "https://github.com/alshadnjr/alshadnjr/commit/232cd7fea3e2daaf9c32c47edaf5804de96771a9"
    }
   },
   {
@@ -435,11 +424,11 @@
    "name": "skinguard-ai",
    "url": "https://github.com/alshadnjr/skinguard-ai",
    "ci": null,
-   "updated": "2026-12-08T19:05:31Z",
+   "updated": "2026-12-29T13:07:30Z",
    "latest": {
-    "message": "fix: resolve auth session 401 console errors, upload error handling, …",
-    "date": "2026-12-08T19:05:31Z",
-    "url": "https://github.com/alshadnjr/skinguard-ai/commit/1b209cc788955678ed58ccbab237b27705b72501"
+    "message": "Say plainly that SkinGuard AI is a demo, not a health tool",
+    "date": "2026-12-29T13:07:30Z",
+    "url": "https://github.com/alshadnjr/skinguard-ai/commit/d99326045523e9bb05aeac7cb0a3cdf2a7b65328"
    }
   },
   {
@@ -451,6 +440,17 @@
     "message": "docs: rewrite README in 12-section format with recorded demo.mp4 and …",
     "date": "2026-12-22T06:11:43Z",
     "url": "https://github.com/alshadnjr/tidelint/commit/d5d082b7c2c94305bfc6620fa71469f2540b8ecf"
+   }
+  },
+  {
+   "name": "undomino",
+   "url": "https://github.com/alshadnjr/undomino",
+   "ci": "passing",
+   "updated": "2026-12-29T13:09:04Z",
+   "latest": {
+    "message": "feat!: rename the project from Agent Undo to Undomino",
+    "date": "2026-12-29T13:09:04Z",
+    "url": "https://github.com/alshadnjr/undomino/commit/d5de1383caf76a7381bda3a676ca840964f362cb"
    }
   }
  ]
