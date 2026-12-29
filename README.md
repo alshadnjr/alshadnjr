@@ -17,7 +17,7 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/llm-bug-hunt"><img src="./assets/tile-bug-hunt.svg" width="100%" alt="LLM Bug Hunt"></a><br>Small AI apps, broken on purpose. Find the bug, fix it, and run the tests to prove it. <a href="https://alshadnjr.github.io/llm-bug-hunt/">Try it live</a>.<br><sub>Python, React. <!-- live:repo:llm-bug-hunt -->CI passing, updated 28 Dec<!-- /live --></sub></td>
-<td width="50%" valign="top"><a href="https://github.com/alshadnjr/agent-undo"><img src="./assets/tile-agent-undo.svg" width="100%" alt="Agent Undo"></a><br>An undo button for AI agents. Shows what they are about to change in Postgres or your files, then lets you approve it and take it back. <a href="https://alshadnjr.github.io/agent-undo/">Try it live</a>.<br><sub>TypeScript, Postgres, MCP. <!-- live:repo:agent-undo -->CI passing, updated 28 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/agent-undo"><img src="./assets/tile-agent-undo.svg" width="100%" alt="Agent Undo"></a><br>An undo button for AI agents. Shows what they are about to change in Postgres or your files, then lets you approve it and take it back. <a href="https://alshadnjr.github.io/agent-undo/">Try it live</a>.<br><sub>TypeScript, Postgres, MCP. <!-- live:repo:agent-undo -->CI failing, updated 28 Dec<!-- /live --></sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/paritylens"><img src="./assets/tile-paritylens.svg" width="100%" alt="ParityLens"></a><br>Runs the old and new version of your Python on the same inputs, then shows the simplest one where they differ. <a href="https://alshadnjr.github.io/paritylens/">Try it live</a>.<br><sub>Python, GitHub Actions. <!-- live:repo:paritylens -->CI passing, updated 29 Dec<!-- /live --></sub></td>
@@ -57,11 +57,11 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 
 | Project | Latest change | When |
 | :-- | :-- | :-- |
+| [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [feat: add ParityLens, Living Factory and Live Schematic](https://github.com/alshadnjr/alshadh-portfolio/commit/ae083c46785bd41db58c6fdb39d39a065cd82010) | 29 Dec |
 | [living-factory](https://github.com/alshadnjr/living-factory) | [Hide machine names when the browser can't show the 3D picture](https://github.com/alshadnjr/living-factory/commit/a5969e96ebc52fdbebc2224e29c04e60f4b9fbe4) | 29 Dec |
 | [paritylens](https://github.com/alshadnjr/paritylens) | [Fix what a review found: copy link fallback, instant examples, cleare…](https://github.com/alshadnjr/paritylens/commit/d786c141437398af62b6e0052469fdda08a5cc47) | 29 Dec |
 | [live-schematic](https://github.com/alshadnjr/live-schematic) | [Keep the motor button in sight on short phones](https://github.com/alshadnjr/live-schematic/commit/25a378abe7f31c1110fac70e09884e04dd4e461a) | 29 Dec |
 | [pii-shield](https://github.com/alshadnjr/pii-shield) | [docs: link the live demo](https://github.com/alshadnjr/pii-shield/commit/8444d629e8c6799f4233af6a57c1c94c3578941c) | 29 Dec |
-| [replaylab-ai](https://github.com/alshadnjr/replaylab-ai) | [Release 0.2.0 and make the example agent work with real models](https://github.com/alshadnjr/replaylab-ai/commit/75531bf094b0ba0a8be0614014cc58dafc4691e4) | 28 Dec |
 
 <!-- /live -->
 

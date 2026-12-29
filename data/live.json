@@ -1,6 +1,6 @@
 {
- "contributions": 451,
- "mergedPullRequests": 41,
+ "contributions": 453,
+ "mergedPullRequests": 42,
  "days": [
   {
    "date": "2026-10-31",
@@ -240,7 +240,7 @@
   },
   {
    "date": "2026-12-29",
-   "count": 12
+   "count": 14
   }
  ],
  "languages": {
@@ -258,7 +258,7 @@
   {
    "name": "agent-undo",
    "url": "https://github.com/alshadnjr/agent-undo",
-   "ci": "passing",
+   "ci": "failing",
    "updated": "2026-12-28T05:49:01Z",
    "latest": {
     "message": "docs: point security reports to GitHub's private form",
@@ -270,11 +270,11 @@
    "name": "alshadh-portfolio",
    "url": "https://github.com/alshadnjr/alshadh-portfolio",
    "ci": null,
-   "updated": "2026-12-28T08:34:35Z",
+   "updated": "2026-12-29T02:44:06Z",
    "latest": {
-    "message": "feat: add LLM Bug Hunt and Agent Undo, and lead with AI engineering",
-    "date": "2026-12-28T08:34:35Z",
-    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/c1597d513a2ca4b3cdbf1227ad1778149180ec04"
+    "message": "feat: add ParityLens, Living Factory and Live Schematic",
+    "date": "2026-12-29T02:44:06Z",
+    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/ae083c46785bd41db58c6fdb39d39a065cd82010"
    }
   },
   {
