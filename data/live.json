@@ -1,11 +1,7 @@
 {
- "contributions": 431,
+ "contributions": 451,
  "mergedPullRequests": 41,
  "days": [
-  {
-   "date": "2026-10-30",
-   "count": 0
-  },
   {
    "date": "2026-10-31",
    "count": 0
@@ -240,16 +236,20 @@
   },
   {
    "date": "2026-12-28",
-   "count": 52
+   "count": 60
+  },
+  {
+   "date": "2026-12-29",
+   "count": 12
   }
  ],
  "languages": {
-  "JavaScript": 1255755,
-  "TypeScript": 1738214,
-  "CSS": 270041,
-  "HTML": 169568,
+  "JavaScript": 1256622,
+  "TypeScript": 2107715,
+  "CSS": 318377,
+  "HTML": 195003,
   "Dockerfile": 3368,
-  "Python": 1103585,
+  "Python": 1107039,
   "Shell": 6275,
   "Jupyter Notebook": 4349,
   "Batchfile": 2169
@@ -258,7 +258,7 @@
   {
    "name": "agent-undo",
    "url": "https://github.com/alshadnjr/agent-undo",
-   "ci": "failing",
+   "ci": "passing",
    "updated": "2026-12-28T05:49:01Z",
    "latest": {
     "message": "docs: point security reports to GitHub's private form",
@@ -281,11 +281,11 @@
    "name": "alshadnjr",
    "url": "https://github.com/alshadnjr/alshadnjr",
    "ci": null,
-   "updated": "2026-12-28T08:31:51Z",
+   "updated": "2026-12-29T02:41:42Z",
    "latest": {
-    "message": "docs: lead the profile with AI engineering",
-    "date": "2026-12-28T08:31:51Z",
-    "url": "https://github.com/alshadnjr/alshadnjr/commit/c9a0bf98dd50e4160c08ffea55f78cf1d0be9267"
+    "message": "feat: add ParityLens, Living Factory and Live Schematic tiles",
+    "date": "2026-12-29T02:41:42Z",
+    "url": "https://github.com/alshadnjr/alshadnjr/commit/d96b1e79e9dc5ed857d257cf69a9cc184e510008"
    }
   },
   {
@@ -346,23 +346,23 @@
   {
    "name": "live-schematic",
    "url": "https://github.com/alshadnjr/live-schematic",
-   "ci": null,
-   "updated": "2026-12-28T18:20:39Z",
+   "ci": "passing",
+   "updated": "2026-12-29T01:11:24Z",
    "latest": {
-    "message": "Start the Live Schematic project",
-    "date": "2026-12-28T18:20:39Z",
-    "url": "https://github.com/alshadnjr/live-schematic/commit/cec981193fbbe5792291ca7c9158adaa16da0f2d"
+    "message": "Keep the motor button in sight on short phones",
+    "date": "2026-12-29T01:11:24Z",
+    "url": "https://github.com/alshadnjr/live-schematic/commit/25a378abe7f31c1110fac70e09884e04dd4e461a"
    }
   },
   {
    "name": "living-factory",
    "url": "https://github.com/alshadnjr/living-factory",
-   "ci": "failing",
-   "updated": "2026-12-28T19:55:25Z",
+   "ci": "passing",
+   "updated": "2026-12-29T01:44:07Z",
    "latest": {
-    "message": "Hold on to a problem that was found while it lasts",
-    "date": "2026-12-28T19:55:25Z",
-    "url": "https://github.com/alshadnjr/living-factory/commit/260b7abf29ab7dcb01fcea3d1b0d38fc7b988bdd"
+    "message": "Hide machine names when the browser can't show the 3D picture",
+    "date": "2026-12-29T01:44:07Z",
+    "url": "https://github.com/alshadnjr/living-factory/commit/a5969e96ebc52fdbebc2224e29c04e60f4b9fbe4"
    }
   },
   {
@@ -390,12 +390,12 @@
   {
    "name": "paritylens",
    "url": "https://github.com/alshadnjr/paritylens",
-   "ci": "failing",
-   "updated": "2026-12-28T19:05:58Z",
+   "ci": "passing",
+   "updated": "2026-12-29T01:12:47Z",
    "latest": {
-    "message": "Check the right Python file on the live site",
-    "date": "2026-12-28T19:05:58Z",
-    "url": "https://github.com/alshadnjr/paritylens/commit/c652256703fe914bd896e89da88b76a6edd9fb94"
+    "message": "Fix what a review found: copy link fallback, instant examples, cleare…",
+    "date": "2026-12-29T01:12:47Z",
+    "url": "https://github.com/alshadnjr/paritylens/commit/d786c141437398af62b6e0052469fdda08a5cc47"
    }
   },
   {
