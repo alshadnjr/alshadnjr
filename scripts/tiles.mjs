@@ -1,4 +1,4 @@
-// Project tiles, buttons and skill ribbons. Patterns are pure fabric: pleats, twill, weave, moiré, stitching, a loom.
+// Project tiles, buttons and skill ribbons. Patterns are pure fabric: pleats, twill, weave, moiré, stitching, a loom, a belt.
 import { P, esc, kf, n1, sheet, svg, tile } from './kit.mjs';
 
 const W = 400, H = 220, FLOOR = 158;
@@ -78,13 +78,14 @@ ${kf('x1', { 0: 'transform:translateX(0)', 100: 'transform:translateX(-400px)' }
       body: `${wires.map((d) => `<path class="c" d="${d}"/>`).join('')}${wires.slice(0, 2).map((d) => `<path class="e" d="${d}"/>`).join('')}${[[90, 76], [190, 26], [250, 126], [330, 66], [330, 106]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="8" fill="${a}"/>`).join('')}`,
     };
   },
-  sort: (a, b) => {
-    // Threads come in tangled on the left and leave in order on the right.
-    const from = [9, 4, 12, 1, 7, 14, 3, 10, 0, 6, 13, 2, 8, 11, 5];
-    const d = (i) => `M-10 ${9 + from[i] * 10}C150 ${9 + from[i] * 10} 130 ${9 + i * 10} 270 ${9 + i * 10}H410`;
+  cinch: (a, b) => {
+    // A bundle of threads with a belt round it that tightens, one notch at a time.
+    const line = (i, w) => { const x = 200 + (i - 12) * 17, m = n1(200 + (i - 12) * 17 * w); return `M${x} -4C${x} 46 ${m} 44 ${m} 79S${x} 112 ${x} ${FLOOR + 4}`; };
+    const belt = (w) => `transform:scaleX(${w})`;
     return {
-      css: `.f{fill:none;stroke-width:4}.fl{stroke-width:4;fill:none;stroke-linecap:round;stroke-dasharray:46 414;animation:fl 8s linear infinite}${kf('fl', { 0: 'stroke-dashoffset:460', 100: 'stroke-dashoffset:0' })}`,
-      body: `${range(15, (i) => `<path class="f" stroke="${i % 5 === 2 ? a : b}" d="${d(i)}"/>`)}<g class="motion">${range(15, (i) => i % 5 === 2 ? '' : `<path class="fl" style="animation-delay:${(-i * 1.7).toFixed(1)}s" stroke="${a}" d="${d(i)}"/>`)}</g>`,
+      css: `.i{fill:none;stroke-width:3.4;animation:7s cubic-bezier(.5,0,.2,1) infinite}.y{fill:${a};transform-origin:200px 79px;${belt(0.42)};animation:belt 7s cubic-bezier(.5,0,.2,1) infinite}${kf('belt', { '0,8,94,100': belt(0.9), '20,32': belt(0.66), '44,82': belt(0.42) })}
+${range(25, (i) => kf(`i${i}`, { '0,8,94,100': `d:path("${line(i, 0.9)}")`, '20,32': `d:path("${line(i, 0.66)}")`, '44,82': `d:path("${line(i, 0.42)}")` }))}`,
+      body: `${range(25, (i) => `<path class="i" style="animation-name:i${i}" stroke="${i % 4 === 0 ? a : b}" d="${line(i, 0.42)}"/>`)}<rect class="y" x="-12" y="70" width="424" height="18" rx="4"/>`,
     };
   },
 };
@@ -143,9 +144,9 @@ export default {
   'tile-paritylens.svg': project('ParityLens', 'pair', rose.strong, rose.mist, rose.mist, rose.soft),
   'tile-living-factory.svg': project('Living Factory', 'loom', blue.deep, blue.mist, blue.strong, blue.soft),
   'tile-live-schematic.svg': project('Live Schematic', 'circuit', violet.deep, violet.mist, violet.mist, violet.strong),
+  'tile-ram-diet.svg': project('RAM Diet', 'cinch', red.soft, red.mist, red.mist, red.deep),
   'tile-detent.svg': project('Detent Relay', 'weave', rose.mist, rose.deep, rose.soft, rose.strong),
   'tile-melodymap.svg': project('MelodyMap', 'twill', blue.strong, blue.mist, blue.deep, blue.soft),
-  'tile-feedback.svg': project('Feedback Engine', 'sort', green.mist, green.deep, green.strong, green.soft),
   'btn-portfolio.svg': button('Portfolio', red),
   'btn-resume.svg': button('Résumé', violet),
   'btn-email.svg': button('Email me', blue),

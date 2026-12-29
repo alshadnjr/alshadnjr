@@ -25,11 +25,11 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/live-schematic"><img src="./assets/tile-live-schematic.svg" width="100%" alt="Live Schematic"></a><br>Switches an old electrical drawing on. Press its buttons, see where the power goes, and find the broken part. <a href="https://alshadnjr.github.io/live-schematic/">Try it live</a>.<br><sub>TypeScript, Three.js, Claude. <!-- live:repo:live-schematic -->CI passing, updated 29 Dec<!-- /live --></sub></td>
-<td width="50%" valign="top"><a href="https://github.com/alshadnjr/detent-relay"><img src="./assets/tile-detent.svg" width="100%" alt="Detent Relay"></a><br>A desktop gear shifter for switching Gemini CLI models, with spring physics and synthesised gearbox sounds.<br><sub>Electron, React, tmux. <!-- live:repo:detent-relay -->CI passing, updated 27 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/ram-diet"><img src="./assets/tile-ram-diet.svg" width="100%" alt="RAM Diet"></a><br>Finds how little memory a Docker app really needs, by giving it less until your own test breaks. <a href="https://alshadnjr.github.io/ram-diet/">Try it live</a>.<br><sub>JavaScript, Node.js, Docker. <!-- live:repo:ram-diet --><!-- /live --></sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/detent-relay"><img src="./assets/tile-detent.svg" width="100%" alt="Detent Relay"></a><br>A desktop gear shifter for switching Gemini CLI models, with spring physics and synthesised gearbox sounds.<br><sub>Electron, React, tmux. <!-- live:repo:detent-relay -->CI passing, updated 27 Dec<!-- /live --></sub></td>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/bipartite-resonance"><img src="./assets/tile-melodymap.svg" width="100%" alt="MelodyMap"></a><br>Recommends music by comparing listeners across a graph of who played and liked what.<br><sub>Python, NetworkX, Streamlit. <!-- live:repo:bipartite-resonance -->CI passing, updated 27 Dec<!-- /live --></sub></td>
-<td width="50%" valign="top"><a href="https://github.com/alshadnjr/Feedback_engine"><img src="./assets/tile-feedback.svg" width="100%" alt="Feedback Engine"></a><br>Sorts multilingual store feedback and flags safety risks. Team project for ZENITH'26. <a href="https://feedbackengine.perfectionists.me">Try it live</a>.<br><sub>Python, scikit-learn, Streamlit. <!-- live:repo:Feedback_engine --><!-- /live --></sub></td>
 </tr>
 </table>
 
@@ -37,6 +37,7 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 <summary><b>More projects</b></summary>
 <br>
 
+- [Feedback Engine](https://github.com/alshadnjr/Feedback_engine): sorts multilingual store feedback and flags safety risks. Team project for ZENITH'26, with a [live demo](https://feedbackengine.perfectionists.me).
 - [Emergency Network](https://github.com/alshadnjr/minimum-cost-emergency-network): compares Prim and Kruskal on 1,255 Bengaluru emergency facilities.
 - [SkinGuard AI](https://github.com/alshadnjr/skinguard-ai): a class project that connects a web app to an image model. The model is barely trained and it is not a health tool.
 - [CareerOS AI](https://github.com/alshadnjr/careeros-ai): a platform for finding internships.
