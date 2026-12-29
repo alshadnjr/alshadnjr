@@ -38,7 +38,7 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 <br>
 
 - [Emergency Network](https://github.com/alshadnjr/minimum-cost-emergency-network): compares Prim and Kruskal on 1,255 Bengaluru emergency facilities.
-- [SkinGuard AI](https://github.com/alshadnjr/skinguard-ai): a wound-monitoring and skin-lesion screening prototype for research, not diagnosis.
+- [SkinGuard AI](https://github.com/alshadnjr/skinguard-ai): a class project that connects a web app to an image model. The model is barely trained and it is not a health tool.
 - [CareerOS AI](https://github.com/alshadnjr/careeros-ai): a platform for finding internships.
 - [BookFlow](https://github.com/alshadnjr/bookflow): appointment booking for small businesses, with Stripe checkout.
 - [Expense Categorizer](https://github.com/alshadnjr/expense-categorizer): sorts bank transactions into spending categories with scikit-learn.
