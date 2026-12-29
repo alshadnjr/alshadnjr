@@ -8,11 +8,11 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/alshadnjr/replaylab-ai"><img src="./assets/tile-replaylab.svg" width="100%" alt="Replaylab AI"></a><br>Shows you where an AI agent went wrong, helps you fix that step, and turns the fix into a test that runs in CI. <a href="https://alshadnjr.github.io/replaylab-ai/">Try it live</a>.<br><sub>TypeScript, SQLite. <!-- live:repo:replaylab-ai -->CI passing, updated 28 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/replaylab-ai"><img src="./assets/tile-replaylab.svg" width="100%" alt="Replaylab AI"></a><br>Shows you where an AI agent went wrong, helps you fix that step, and turns the fix into a test that runs in CI. <a href="https://alshadnjr.github.io/replaylab-ai/">Try it live</a>.<br><sub>TypeScript, SQLite. <!-- live:repo:replaylab-ai -->CI passing, updated 29 Dec<!-- /live --></sub></td>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/pii-shield"><img src="./assets/tile-pii-shield.svg" width="100%" alt="PII Shield"></a><br>Hides emails, phone numbers, PAN and Aadhaar before a prompt reaches an AI model, then puts them back in the reply. <a href="https://alshadnjr.github.io/pii-shield/">Try it live</a>.<br><sub>JavaScript, Node.js. <!-- live:repo:pii-shield -->CI passing, updated 29 Dec<!-- /live --></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/alshadnjr/safar-mvp"><img src="./assets/tile-safar.svg" width="100%" alt="SAFAR"></a><br>A trip planner for India that rearranges your day when it rains. Team project for Smart India Hackathon 2026. <a href="https://safar-mvp-ivory.vercel.app">Try it live</a>.<br><sub>TypeScript, Gemini. <!-- live:repo:safar-mvp -->CI passing, updated 27 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/safar-mvp"><img src="./assets/tile-safar.svg" width="100%" alt="SAFAR"></a><br>A trip planner for India that rearranges your day when it rains. Team project for Smart India Hackathon 2026. <a href="https://safar-mvp-ivory.vercel.app">Try it live</a>.<br><sub>TypeScript, Gemini. <!-- live:repo:safar-mvp -->CI passing, updated 29 Dec<!-- /live --></sub></td>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/tidelint"><img src="./assets/tile-tidelint.svg" width="100%" alt="Tidelint"></a><br>A self-hosted toolbox for cleaning, deduplicating, converting and masking CSV, Excel and JSON files.<br><sub>TypeScript, Python, FastAPI. <!-- live:repo:tidelint -->CI passing, updated 22 Dec<!-- /live --></sub></td>
 </tr>
 <tr>
@@ -57,11 +57,11 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 
 | Project | Latest change | When |
 | :-- | :-- | :-- |
-| [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [feat: add ParityLens, Living Factory and Live Schematic](https://github.com/alshadnjr/alshadh-portfolio/commit/ae083c46785bd41db58c6fdb39d39a065cd82010) | 29 Dec |
+| [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [feat: add live links for Replaylab and PII Shield](https://github.com/alshadnjr/alshadh-portfolio/commit/cb2959633d2281433c46167f7ebfee66fad33d61) | 29 Dec |
+| [pii-shield](https://github.com/alshadnjr/pii-shield) | [Use everyday words in the playground](https://github.com/alshadnjr/pii-shield/commit/9e0f5695d6fbbf119008640cd310897e42b6cd40) | 29 Dec |
+| [replaylab-ai](https://github.com/alshadnjr/replaylab-ai) | [Add a try-it box to the first screen and improve the phone view](https://github.com/alshadnjr/replaylab-ai/commit/6633c255ba25b81b94a7468c8e21ade67ce47656) | 29 Dec |
 | [living-factory](https://github.com/alshadnjr/living-factory) | [Hide machine names when the browser can't show the 3D picture](https://github.com/alshadnjr/living-factory/commit/a5969e96ebc52fdbebc2224e29c04e60f4b9fbe4) | 29 Dec |
 | [paritylens](https://github.com/alshadnjr/paritylens) | [Fix what a review found: copy link fallback, instant examples, cleare…](https://github.com/alshadnjr/paritylens/commit/d786c141437398af62b6e0052469fdda08a5cc47) | 29 Dec |
-| [live-schematic](https://github.com/alshadnjr/live-schematic) | [Keep the motor button in sight on short phones](https://github.com/alshadnjr/live-schematic/commit/25a378abe7f31c1110fac70e09884e04dd4e461a) | 29 Dec |
-| [pii-shield](https://github.com/alshadnjr/pii-shield) | [docs: link the live demo](https://github.com/alshadnjr/pii-shield/commit/8444d629e8c6799f4233af6a57c1c94c3578941c) | 29 Dec |
 
 <!-- /live -->
 

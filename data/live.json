@@ -1,6 +1,6 @@
 {
- "contributions": 453,
- "mergedPullRequests": 42,
+ "contributions": 476,
+ "mergedPullRequests": 48,
  "days": [
   {
    "date": "2026-10-31",
@@ -240,13 +240,13 @@
   },
   {
    "date": "2026-12-29",
-   "count": 14
+   "count": 37
   }
  ],
  "languages": {
-  "JavaScript": 1256622,
-  "TypeScript": 2107715,
-  "CSS": 318377,
+  "JavaScript": 1263982,
+  "TypeScript": 2116325,
+  "CSS": 319214,
   "HTML": 195003,
   "Dockerfile": 3368,
   "Python": 1107039,
@@ -270,22 +270,22 @@
    "name": "alshadh-portfolio",
    "url": "https://github.com/alshadnjr/alshadh-portfolio",
    "ci": null,
-   "updated": "2026-12-29T02:44:06Z",
+   "updated": "2026-12-29T09:47:35Z",
    "latest": {
-    "message": "feat: add ParityLens, Living Factory and Live Schematic",
-    "date": "2026-12-29T02:44:06Z",
-    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/ae083c46785bd41db58c6fdb39d39a065cd82010"
+    "message": "feat: add live links for Replaylab and PII Shield",
+    "date": "2026-12-29T09:47:35Z",
+    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/cb2959633d2281433c46167f7ebfee66fad33d61"
    }
   },
   {
    "name": "alshadnjr",
    "url": "https://github.com/alshadnjr/alshadnjr",
    "ci": null,
-   "updated": "2026-12-29T02:41:42Z",
+   "updated": "2026-12-29T09:47:30Z",
    "latest": {
-    "message": "feat: add ParityLens, Living Factory and Live Schematic tiles",
-    "date": "2026-12-29T02:41:42Z",
-    "url": "https://github.com/alshadnjr/alshadnjr/commit/d96b1e79e9dc5ed857d257cf69a9cc184e510008"
+    "message": "docs: add live links for Replaylab and PII Shield",
+    "date": "2026-12-29T09:47:30Z",
+    "url": "https://github.com/alshadnjr/alshadnjr/commit/ee6a02116af2f2d74dd9094e00794e60dd3aa488"
    }
   },
   {
@@ -402,29 +402,29 @@
    "name": "pii-shield",
    "url": "https://github.com/alshadnjr/pii-shield",
    "ci": "passing",
-   "updated": "2026-12-28T18:43:45Z",
+   "updated": "2026-12-29T09:32:14Z",
    "latest": {
-    "message": "docs: link the live demo",
-    "date": "2026-12-28T18:43:45Z",
-    "url": "https://github.com/alshadnjr/pii-shield/commit/8444d629e8c6799f4233af6a57c1c94c3578941c"
+    "message": "Use everyday words in the playground",
+    "date": "2026-12-29T09:32:14Z",
+    "url": "https://github.com/alshadnjr/pii-shield/commit/9e0f5695d6fbbf119008640cd310897e42b6cd40"
    }
   },
   {
    "name": "replaylab-ai",
    "url": "https://github.com/alshadnjr/replaylab-ai",
    "ci": "passing",
-   "updated": "2026-12-28T16:59:54Z",
+   "updated": "2026-12-29T09:32:10Z",
    "latest": {
-    "message": "Release 0.2.0 and make the example agent work with real models",
-    "date": "2026-12-28T16:59:54Z",
-    "url": "https://github.com/alshadnjr/replaylab-ai/commit/75531bf094b0ba0a8be0614014cc58dafc4691e4"
+    "message": "Add a try-it box to the first screen and improve the phone view",
+    "date": "2026-12-29T09:32:10Z",
+    "url": "https://github.com/alshadnjr/replaylab-ai/commit/6633c255ba25b81b94a7468c8e21ade67ce47656"
    }
   },
   {
    "name": "safar-mvp",
    "url": "https://github.com/alshadnjr/safar-mvp",
    "ci": "passing",
-   "updated": "2026-12-27T05:53:26Z",
+   "updated": "2026-12-29T07:55:52Z",
    "latest": {
     "message": "Rain rehearsal lands on an outdoor stop",
     "date": "2026-12-27T05:48:34Z",
