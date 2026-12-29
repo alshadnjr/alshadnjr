@@ -1,6 +1,6 @@
 {
- "contributions": 493,
- "mergedPullRequests": 51,
+ "contributions": 506,
+ "mergedPullRequests": 52,
  "days": [
   {
    "date": "2026-10-31",
@@ -240,14 +240,14 @@
   },
   {
    "date": "2026-12-29",
-   "count": 51
+   "count": 64
   }
  ],
  "languages": {
-  "JavaScript": 1280815,
-  "TypeScript": 2153134,
-  "CSS": 334850,
-  "HTML": 195015,
+  "JavaScript": 1324302,
+  "TypeScript": 2198796,
+  "CSS": 355700,
+  "HTML": 205113,
   "Dockerfile": 3368,
   "Python": 1049480,
   "Shell": 6275,
@@ -259,22 +259,22 @@
    "name": "alshadh-portfolio",
    "url": "https://github.com/alshadnjr/alshadh-portfolio",
    "ci": null,
-   "updated": "2026-12-29T13:16:55Z",
+   "updated": "2026-12-29T17:50:45Z",
    "latest": {
-    "message": "feat: rename Agent Undo to Undomino",
-    "date": "2026-12-29T13:11:34Z",
-    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/10ff3ac714a393f64b1785a51df43d8ccef150e1"
+    "message": "feat: add RAM Diet",
+    "date": "2026-12-29T17:50:45Z",
+    "url": "https://github.com/alshadnjr/alshadh-portfolio/commit/444e9ad2278ba7bd3b127b74275c573b3aef7b63"
    }
   },
   {
    "name": "alshadnjr",
    "url": "https://github.com/alshadnjr/alshadnjr",
    "ci": null,
-   "updated": "2026-12-29T13:16:51Z",
+   "updated": "2026-12-29T17:49:35Z",
    "latest": {
-    "message": "docs: rename Agent Undo to Undomino",
-    "date": "2026-12-29T13:11:34Z",
-    "url": "https://github.com/alshadnjr/alshadnjr/commit/232cd7fea3e2daaf9c32c47edaf5804de96771a9"
+    "message": "feat: add the RAM Diet tile",
+    "date": "2026-12-29T17:49:35Z",
+    "url": "https://github.com/alshadnjr/alshadnjr/commit/c26a6b8d2f58a6cbd5e6dafcddd79dc4df7e1939"
    }
   },
   {
@@ -396,6 +396,17 @@
     "message": "Use everyday words in the playground",
     "date": "2026-12-29T09:32:14Z",
     "url": "https://github.com/alshadnjr/pii-shield/commit/9e0f5695d6fbbf119008640cd310897e42b6cd40"
+   }
+  },
+  {
+   "name": "ram-diet",
+   "url": "https://github.com/alshadnjr/ram-diet",
+   "ci": "passing",
+   "updated": "2026-12-29T16:42:56Z",
+   "latest": {
+    "message": "Stop the test on Ctrl C, refuse a bad --json path before measuring, a…",
+    "date": "2026-12-29T16:42:56Z",
+    "url": "https://github.com/alshadnjr/ram-diet/commit/8c2636dac28705c3dd907b90cd0fa8efc18f1b51"
    }
   },
   {

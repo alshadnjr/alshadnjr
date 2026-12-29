@@ -25,7 +25,7 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/live-schematic"><img src="./assets/tile-live-schematic.svg" width="100%" alt="Live Schematic"></a><br>Switches an old electrical drawing on. Press its buttons, see where the power goes, and find the broken part. <a href="https://alshadnjr.github.io/live-schematic/">Try it live</a>.<br><sub>TypeScript, Three.js, Claude. <!-- live:repo:live-schematic -->CI passing, updated 29 Dec<!-- /live --></sub></td>
-<td width="50%" valign="top"><a href="https://github.com/alshadnjr/ram-diet"><img src="./assets/tile-ram-diet.svg" width="100%" alt="RAM Diet"></a><br>Finds how little memory a Docker app really needs, by giving it less until your own test breaks. <a href="https://alshadnjr.github.io/ram-diet/">Try it live</a>.<br><sub>JavaScript, Node.js, Docker. <!-- live:repo:ram-diet --><!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/ram-diet"><img src="./assets/tile-ram-diet.svg" width="100%" alt="RAM Diet"></a><br>Finds how little memory a Docker app really needs, by giving it less until your own test breaks. <a href="https://alshadnjr.github.io/ram-diet/">Try it live</a>.<br><sub>JavaScript, Node.js, Docker. <!-- live:repo:ram-diet -->CI passing, updated 29 Dec<!-- /live --></sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/detent-relay"><img src="./assets/tile-detent.svg" width="100%" alt="Detent Relay"></a><br>A desktop gear shifter for switching Gemini CLI models, with spring physics and synthesised gearbox sounds.<br><sub>Electron, React, tmux. <!-- live:repo:detent-relay -->CI passing, updated 27 Dec<!-- /live --></sub></td>
@@ -58,11 +58,11 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 
 | Project | Latest change | When |
 | :-- | :-- | :-- |
-| [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [feat: rename Agent Undo to Undomino](https://github.com/alshadnjr/alshadh-portfolio/commit/10ff3ac714a393f64b1785a51df43d8ccef150e1) | 29 Dec |
+| [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [feat: add RAM Diet](https://github.com/alshadnjr/alshadh-portfolio/commit/444e9ad2278ba7bd3b127b74275c573b3aef7b63) | 29 Dec |
+| [ram-diet](https://github.com/alshadnjr/ram-diet) | [Stop the test on Ctrl C, refuse a bad --json path before measuring, a…](https://github.com/alshadnjr/ram-diet/commit/8c2636dac28705c3dd907b90cd0fa8efc18f1b51) | 29 Dec |
 | [undomino](https://github.com/alshadnjr/undomino) | [feat!: rename the project from Agent Undo to Undomino](https://github.com/alshadnjr/undomino/commit/d5de1383caf76a7381bda3a676ca840964f362cb) | 29 Dec |
 | [skinguard-ai](https://github.com/alshadnjr/skinguard-ai) | [Say plainly that SkinGuard AI is a demo, not a health tool](https://github.com/alshadnjr/skinguard-ai/commit/d99326045523e9bb05aeac7cb0a3cdf2a7b65328) | 29 Dec |
 | [pii-shield](https://github.com/alshadnjr/pii-shield) | [Use everyday words in the playground](https://github.com/alshadnjr/pii-shield/commit/9e0f5695d6fbbf119008640cd310897e42b6cd40) | 29 Dec |
-| [replaylab-ai](https://github.com/alshadnjr/replaylab-ai) | [Add a try-it box to the first screen and improve the phone view](https://github.com/alshadnjr/replaylab-ai/commit/6633c255ba25b81b94a7468c8e21ade67ce47656) | 29 Dec |
 
 <!-- /live -->
 
