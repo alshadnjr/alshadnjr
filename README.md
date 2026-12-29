@@ -20,8 +20,16 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/agent-undo"><img src="./assets/tile-agent-undo.svg" width="100%" alt="Agent Undo"></a><br>An undo button for AI agents. Shows what they are about to change in Postgres or your files, then lets you approve it and take it back. <a href="https://alshadnjr.github.io/agent-undo/">Try it live</a>.<br><sub>TypeScript, Postgres, MCP. <!-- live:repo:agent-undo -->CI failing, updated 28 Dec<!-- /live --></sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/paritylens"><img src="./assets/tile-paritylens.svg" width="100%" alt="ParityLens"></a><br>Runs the old and new version of your Python on the same inputs, then shows the simplest one where they differ. <a href="https://alshadnjr.github.io/paritylens/">Try it live</a>.<br><sub>Python, GitHub Actions. <!-- live:repo:paritylens -->CI failing, updated 29 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/living-factory"><img src="./assets/tile-living-factory.svg" width="100%" alt="Living Factory"></a><br>A 3D factory you can ask what's wrong. Tells a failing machine from a broken sensor, and shows the readings that prove it. <a href="https://alshadnjr.github.io/living-factory/">Try it live</a>.<br><sub>TypeScript, Three.js, MQTT. <!-- live:repo:living-factory -->CI failing, updated 29 Dec<!-- /live --></sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/live-schematic"><img src="./assets/tile-live-schematic.svg" width="100%" alt="Live Schematic"></a><br>Switches an old electrical drawing on. Press its buttons, see where the power goes, and find the broken part. <a href="https://alshadnjr.github.io/live-schematic/">Try it live</a>.<br><sub>TypeScript, Three.js, Claude. <!-- live:repo:live-schematic -->updated 28 Dec<!-- /live --></sub></td>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/detent-relay"><img src="./assets/tile-detent.svg" width="100%" alt="Detent Relay"></a><br>A desktop gear shifter for switching Gemini CLI models, with spring physics and synthesised gearbox sounds.<br><sub>Electron, React, tmux. <!-- live:repo:detent-relay -->CI passing, updated 27 Dec<!-- /live --></sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/bipartite-resonance"><img src="./assets/tile-melodymap.svg" width="100%" alt="MelodyMap"></a><br>Recommends music by comparing listeners across a graph of who played and liked what.<br><sub>Python, NetworkX, Streamlit. <!-- live:repo:bipartite-resonance -->CI passing, updated 27 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/Feedback_engine"><img src="./assets/tile-feedback.svg" width="100%" alt="Feedback Engine"></a><br>Sorts multilingual store feedback and flags safety risks. Team project for ZENITH'26. <a href="https://feedbackengine.perfectionists.me">Try it live</a>.<br><sub>Python, scikit-learn, Streamlit. <!-- live:repo:Feedback_engine --><!-- /live --></sub></td>
 </tr>
 </table>
 
@@ -29,7 +37,6 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 <summary><b>More projects</b></summary>
 <br>
 
-- [Feedback Engine](https://github.com/alshadnjr/Feedback_engine): sorts multilingual store feedback and flags safety risks. Team project for ZENITH'26, with a [live demo](https://feedbackengine.perfectionists.me).
 - [Emergency Network](https://github.com/alshadnjr/minimum-cost-emergency-network): compares Prim and Kruskal on 1,255 Bengaluru emergency facilities.
 - [SkinGuard AI](https://github.com/alshadnjr/skinguard-ai): a wound-monitoring and skin-lesion screening prototype for research, not diagnosis.
 - [CareerOS AI](https://github.com/alshadnjr/careeros-ai): a platform for finding internships.
@@ -40,7 +47,7 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 
 ## What I work with
 
-<picture><source media="(max-width: 600px)" srcset="./assets/skills-slim.svg"><img src="./assets/skills.svg" width="100%" alt="Web: React, Next.js, TypeScript, Node.js, Express, MongoDB, PostgreSQL, Prisma, Three.js, Electron. AI and ML: LLM apps, RAG, MCP, PyTorch, scikit-learn, LightGBM, YOLOv8, OpenCV, FastAPI, NetworkX. IoT and systems: Socket.IO, sensor telemetry, Docker, GitHub Actions, Shell, Vercel."></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/skills-slim.svg"><img src="./assets/skills.svg" width="100%" alt="Web: React, Next.js, TypeScript, Node.js, Express, MongoDB, PostgreSQL, Prisma, Three.js, Electron. AI and ML: LLM apps, RAG, MCP, PyTorch, scikit-learn, LightGBM, YOLOv8, OpenCV, FastAPI, NetworkX. IoT and systems: Socket.IO, MQTT, sensor telemetry, Docker, GitHub Actions, Shell, Vercel."></picture>
 
 ## Live from GitHub
 

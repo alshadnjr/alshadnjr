@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" role="img" aria-label="Live Schematic">
+<title>Live Schematic</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.n{font-size:32px;font-weight:800;letter-spacing:-.025em;fill:#E6C7E6}.c{fill:none;stroke:#663399;stroke-width:5;stroke-linejoin:round}.e{fill:none;stroke:#E6C7E6;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:34 86;animation:flow 4s linear infinite}@keyframes flow{0%{stroke-dashoffset:120}100%{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.motion{display:none}}</style>
+<clipPath id="frame"><rect width="400" height="220" rx="14"/></clipPath>
+<g clip-path="url(#frame)"><rect width="400" height="220" fill="#2E1A47"/><path class="c" d="M-10 26H90V76H190V26H410"/><path class="c" d="M-10 126H60V96H150V126H250V66H330V106H410"/><path class="c" d="M190 26V-10M250 126V170M330 66V-10M90 76V170M330 106V170"/><path class="c" d="M-10 56H40V-10M290 170V146H410"/><path class="e" d="M-10 26H90V76H190V26H410"/><path class="e" d="M-10 126H60V96H150V126H250V66H330V106H410"/><circle cx="90" cy="76" r="8" fill="#E6C7E6"/><circle cx="190" cy="26" r="8" fill="#E6C7E6"/><circle cx="250" cy="126" r="8" fill="#E6C7E6"/><circle cx="330" cy="66" r="8" fill="#E6C7E6"/><circle cx="330" cy="106" r="8" fill="#E6C7E6"/><rect y="158" width="400" height="62" fill="#2E1A47"/><text class="n" x="20" y="201">Live Schematic</text>
+<path d="M362 200l14 -14m-11 0h11v11" fill="none" stroke="#E6C7E6" stroke-width="3"/></g>
+</svg>

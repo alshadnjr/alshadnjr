@@ -1,4 +1,4 @@
-// Project tiles, buttons and skill ribbons. Patterns are pure fabric: pleats, twill, weave, moiré, stitching.
+// Project tiles, buttons and skill ribbons. Patterns are pure fabric: pleats, twill, weave, moiré, stitching, a loom.
 import { P, esc, kf, n1, sheet, svg, tile } from './kit.mjs';
 
 const W = 400, H = 220, FLOOR = 158;
@@ -54,6 +54,39 @@ ${kf('x1', { 0: 'transform:translateX(0)', 100: 'transform:translateX(-400px)' }
 .m{animation:sew 9s cubic-bezier(.6,0,.3,1) infinite}${kf('sew', { '0,12,88,100': 'transform:translateX(0)', '44,56': 'transform:translateX(-330px)' })}`,
     body: `<defs>${range(6, (i) => `<clipPath id="c${i}"><rect class="m" style="animation-delay:${(-i * 0.45).toFixed(2)}s" width="400" height="${FLOOR}"/></clipPath>`)}</defs>${range(6, (i) => { const d = `M8 ${17 + i * 25}H392`; return `<path class="q" d="${d}"/><path class="z" clip-path="url(#c${i})" stroke-dashoffset="${i % 2 * 16}" d="${d}"/>`; })}`,
   }),
+  pair: (a, b) => {
+    // The same cloth twice, before and after. One thread doesn't match.
+    const len = (i) => 26 + 18 * Math.sin(i * 0.62) + 12 * Math.sin(i * 1.7), odd = 13;
+    const thread = (i, y, f) => `<rect${f} x="${10 + i * 20}" y="${n1(y - len(i))}" width="9" height="${n1(len(i))}"`;
+    return {
+      css: `.p{fill:${b}}.o{fill:${a};transform-box:fill-box;transform-origin:bottom;transform:scaleY(.26);animation:odd 6s ease-in-out infinite}${kf('odd', { '0,18,82,100': 'transform:scaleY(1)', '34,66': 'transform:scaleY(.26)' })}
+.s{fill:none;stroke:${a};stroke-width:2;stroke-dasharray:4 5}`,
+      body: `${[70, 146].map((y, k) => range(20, (i) => i === odd ? `${thread(i, y, k ? ' class="o"' : ` fill="${a}"`)}/>` : `${thread(i, y, ' class="p"')}/>`) + `<path class="s" d="M0 ${y + 4}H400"/>`).join('')}`,
+    };
+  },
+  loom: (a, b, bg) => ({
+    // Two sets of warp threads trade places while the shuttle runs between them.
+    css: `.h{animation:lift 3.5s ease-in-out infinite alternate}.h2{animation-delay:-3.5s}${kf('lift', { '0,20': 'transform:translateY(-9px)', '80,100': 'transform:translateY(9px)' })}
+.u{transform:translateX(150px);animation:shut 7s cubic-bezier(.6,0,.4,1) infinite}${kf('shut', { '0,100': 'transform:translateX(-90px)', 50: 'transform:translateX(400px)' })}`,
+    body: `${range(6, (i) => `<path d="M0 ${112 + i * 8}H400" stroke="${a}" stroke-width="4.5"/>`)}<g class="h">${range(20, (i) => `<path d="M${i * 20 + 5} -12V${FLOOR + 12}" stroke="${b}" stroke-width="3"/><circle cx="${i * 20 + 5}" cy="32" r="4.5" fill="${b}"/>`)}</g><g class="u"><path d="M0 76Q14 62 45 62T90 76Q76 90 45 90T0 76z" fill="${a}"/><rect x="26" y="70" width="38" height="12" rx="6" fill="${bg}"/></g><g class="h h2">${range(20, (i) => `<path d="M${i * 20 + 15} -12V${FLOOR + 12}" stroke="${b}" stroke-width="3"/><circle cx="${i * 20 + 15}" cy="46" r="4.5" fill="${b}"/>`)}</g>`,
+  }),
+  circuit: (a, b) => {
+    // Conductive thread sewn like a wiring diagram, with current running through it.
+    const wires = ['M-10 26H90V76H190V26H410', 'M-10 126H60V96H150V126H250V66H330V106H410', 'M190 26V-10M250 126V170M330 66V-10M90 76V170M330 106V170', 'M-10 56H40V-10M290 170V146H410'];
+    return {
+      css: `.c{fill:none;stroke:${b};stroke-width:5;stroke-linejoin:round}.e{fill:none;stroke:${a};stroke-width:5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:34 86;animation:flow 4s linear infinite}${kf('flow', { 0: 'stroke-dashoffset:120', 100: 'stroke-dashoffset:0' })}`,
+      body: `${wires.map((d) => `<path class="c" d="${d}"/>`).join('')}${wires.slice(0, 2).map((d) => `<path class="e" d="${d}"/>`).join('')}${[[90, 76], [190, 26], [250, 126], [330, 66], [330, 106]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="8" fill="${a}"/>`).join('')}`,
+    };
+  },
+  sort: (a, b) => {
+    // Threads come in tangled on the left and leave in order on the right.
+    const from = [9, 4, 12, 1, 7, 14, 3, 10, 0, 6, 13, 2, 8, 11, 5];
+    const d = (i) => `M-10 ${9 + from[i] * 10}C150 ${9 + from[i] * 10} 130 ${9 + i * 10} 270 ${9 + i * 10}H410`;
+    return {
+      css: `.f{fill:none;stroke-width:4}.fl{stroke-width:4;fill:none;stroke-linecap:round;stroke-dasharray:46 414;animation:fl 8s linear infinite}${kf('fl', { 0: 'stroke-dashoffset:460', 100: 'stroke-dashoffset:0' })}`,
+      body: `${range(15, (i) => `<path class="f" stroke="${i % 5 === 2 ? a : b}" d="${d(i)}"/>`)}<g class="motion">${range(15, (i) => i % 5 === 2 ? '' : `<path class="fl" style="animation-delay:${(-i * 1.7).toFixed(1)}s" stroke="${a}" d="${d(i)}"/>`)}</g>`,
+    };
+  },
 };
 
 function project(name, pattern, bg, ink, a, b) {
@@ -78,7 +111,7 @@ function button(label, f) {
 const SKILLS = [
   ['Web', ['React', 'Next.js', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'PostgreSQL', 'Prisma', 'Three.js', 'Electron']],
   ['AI and ML', ['LLM apps', 'RAG', 'MCP', 'PyTorch', 'scikit-learn', 'LightGBM', 'YOLOv8', 'OpenCV', 'FastAPI', 'NetworkX']],
-  ['IoT and systems', ['Socket.IO', 'Sensor telemetry', 'Docker', 'GitHub Actions', 'Shell', 'Vercel']],
+  ['IoT and systems', ['Socket.IO', 'MQTT', 'Sensor telemetry', 'Docker', 'GitHub Actions', 'Shell', 'Vercel']],
 ];
 // Rough advance widths, so textLength barely has to stretch anything.
 const advance = (t) => [...t].reduce((a, c) => a + (/[ilj.,I' ]/.test(c) ? 0.28 : /[tfr-]/.test(c) ? 0.38 : /[mwMW]/.test(c) ? 0.86 : /[A-Z0-9]/.test(c) ? 0.68 : 0.565), 0);
@@ -107,8 +140,12 @@ export default {
   'tile-tidelint.svg': project('Tidelint', 'spool', violet.strong, violet.mist, violet.mist, violet.deep),
   'tile-bug-hunt.svg': project('LLM Bug Hunt', 'snag', violet.mist, violet.deep, violet.strong, violet.soft),
   'tile-agent-undo.svg': project('Agent Undo', 'stitch', green.strong, green.mist, green.mist, green.soft),
+  'tile-paritylens.svg': project('ParityLens', 'pair', rose.strong, rose.mist, rose.mist, rose.soft),
+  'tile-living-factory.svg': project('Living Factory', 'loom', blue.deep, blue.mist, blue.strong, blue.soft),
+  'tile-live-schematic.svg': project('Live Schematic', 'circuit', violet.deep, violet.mist, violet.mist, violet.strong),
   'tile-detent.svg': project('Detent Relay', 'weave', rose.mist, rose.deep, rose.soft, rose.strong),
   'tile-melodymap.svg': project('MelodyMap', 'twill', blue.strong, blue.mist, blue.deep, blue.soft),
+  'tile-feedback.svg': project('Feedback Engine', 'sort', green.mist, green.deep, green.strong, green.soft),
   'btn-portfolio.svg': button('Portfolio', red),
   'btn-resume.svg': button('Résumé', violet),
   'btn-email.svg': button('Email me', blue),
