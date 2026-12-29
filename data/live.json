@@ -256,14 +256,14 @@
  },
  "repos": [
   {
-   "name": "agent-undo",
-   "url": "https://github.com/alshadnjr/agent-undo",
+   "name": "undomino",
+   "url": "https://github.com/alshadnjr/undomino",
    "ci": "failing",
    "updated": "2026-12-28T05:49:01Z",
    "latest": {
     "message": "docs: point security reports to GitHub's private form",
     "date": "2026-12-28T05:49:01Z",
-    "url": "https://github.com/alshadnjr/agent-undo/commit/5a125bf145c789e924fe6064eb0f88fd9cf9445b"
+    "url": "https://github.com/alshadnjr/undomino/commit/5a125bf145c789e924fe6064eb0f88fd9cf9445b"
    }
   },
   {
