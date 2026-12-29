@@ -9,7 +9,7 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/replaylab-ai"><img src="./assets/tile-replaylab.svg" width="100%" alt="Replaylab AI"></a><br>Shows you where an AI agent went wrong, helps you fix that step, and turns the fix into a test that runs in CI. <a href="https://alshadnjr.github.io/replaylab-ai/">Try it live</a>.<br><sub>TypeScript, SQLite. <!-- live:repo:replaylab-ai -->CI passing, updated 29 Dec<!-- /live --></sub></td>
-<td width="50%" valign="top"><a href="https://github.com/alshadnjr/pii-shield"><img src="./assets/tile-pii-shield.svg" width="100%" alt="PII Shield"></a><br>Hides emails, phone numbers, PAN and Aadhaar before a prompt reaches an AI model, then puts them back in the reply. <a href="https://alshadnjr.github.io/pii-shield/">Try it live</a>.<br><sub>JavaScript, Node.js. <!-- live:repo:pii-shield -->CI passing, updated 29 Dec<!-- /live --></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alshadnjr/pii-shield"><img src="./assets/tile-pii-shield.svg" width="100%" alt="PII Shield"></a><br>Hides emails, phone numbers, PAN and Aadhaar before a prompt reaches an AI model, then puts them back in the reply. <a href="https://alshadnjr.github.io/pii-shield/">Try it live</a>.<br><sub>JavaScript, Node.js. <!-- live:repo:pii-shield -->CI passing, updated 30 Dec<!-- /live --></sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alshadnjr/safar-mvp"><img src="./assets/tile-safar.svg" width="100%" alt="SAFAR"></a><br>A trip planner for India that rearranges your day when it rains. Team project for Smart India Hackathon 2026. <a href="https://safar-mvp-ivory.vercel.app">Try it live</a>.<br><sub>TypeScript, Gemini. <!-- live:repo:safar-mvp -->CI passing, updated 29 Dec<!-- /live --></sub></td>
@@ -58,11 +58,11 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 
 | Project | Latest change | When |
 | :-- | :-- | :-- |
+| [pii-shield](https://github.com/alshadnjr/pii-shield) | [Add the clinic demo video to the live demo site](https://github.com/alshadnjr/pii-shield/commit/17dcc665b0bfadb72474bc1d915c1a20444e57a6) | 30 Dec |
 | [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [feat: add RAM Diet](https://github.com/alshadnjr/alshadh-portfolio/commit/444e9ad2278ba7bd3b127b74275c573b3aef7b63) | 29 Dec |
 | [ram-diet](https://github.com/alshadnjr/ram-diet) | [Stop the test on Ctrl C, refuse a bad --json path before measuring, a…](https://github.com/alshadnjr/ram-diet/commit/8c2636dac28705c3dd907b90cd0fa8efc18f1b51) | 29 Dec |
 | [undomino](https://github.com/alshadnjr/undomino) | [feat!: rename the project from Agent Undo to Undomino](https://github.com/alshadnjr/undomino/commit/d5de1383caf76a7381bda3a676ca840964f362cb) | 29 Dec |
 | [skinguard-ai](https://github.com/alshadnjr/skinguard-ai) | [Say plainly that SkinGuard AI is a demo, not a health tool](https://github.com/alshadnjr/skinguard-ai/commit/d99326045523e9bb05aeac7cb0a3cdf2a7b65328) | 29 Dec |
-| [pii-shield](https://github.com/alshadnjr/pii-shield) | [Use everyday words in the playground](https://github.com/alshadnjr/pii-shield/commit/9e0f5695d6fbbf119008640cd310897e42b6cd40) | 29 Dec |
 
 <!-- /live -->
 
