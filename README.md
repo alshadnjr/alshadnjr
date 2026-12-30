@@ -58,7 +58,7 @@ I'm a computer science (IoT) student at Jain University, Bengaluru. I build tool
 
 | Project | Latest change | When |
 | :-- | :-- | :-- |
-| [pii-shield](https://github.com/alshadnjr/pii-shield) | [Add the clinic demo video to the live demo site](https://github.com/alshadnjr/pii-shield/commit/17dcc665b0bfadb72474bc1d915c1a20444e57a6) | 30 Dec |
+| [pii-shield](https://github.com/alshadnjr/pii-shield) | [Show the new demo video in the README and demo folder](https://github.com/alshadnjr/pii-shield/commit/a13348e9ca4fec01611b2cb19305b9975bf1d30d) | 30 Dec |
 | [alshadh-portfolio](https://github.com/alshadnjr/alshadh-portfolio) | [feat: add RAM Diet](https://github.com/alshadnjr/alshadh-portfolio/commit/444e9ad2278ba7bd3b127b74275c573b3aef7b63) | 29 Dec |
 | [ram-diet](https://github.com/alshadnjr/ram-diet) | [Stop the test on Ctrl C, refuse a bad --json path before measuring, a…](https://github.com/alshadnjr/ram-diet/commit/8c2636dac28705c3dd907b90cd0fa8efc18f1b51) | 29 Dec |
 | [undomino](https://github.com/alshadnjr/undomino) | [feat!: rename the project from Agent Undo to Undomino](https://github.com/alshadnjr/undomino/commit/d5de1383caf76a7381bda3a676ca840964f362cb) | 29 Dec |
