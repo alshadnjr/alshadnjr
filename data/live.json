@@ -3,10 +3,6 @@
  "mergedPullRequests": 53,
  "days": [
   {
-   "date": "2026-11-01",
-   "count": 0
-  },
-  {
    "date": "2026-11-02",
    "count": 0
   },
@@ -241,6 +237,10 @@
   {
    "date": "2026-12-30",
    "count": 3
+  },
+  {
+   "date": "2026-12-31",
+   "count": 0
   }
  ],
  "languages": {
